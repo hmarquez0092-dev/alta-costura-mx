@@ -1,0 +1,1257 @@
+{
+  "version": "2026-12-15.4",
+  "brand": {
+    "name": "René Fosado México",
+    "logoIvory": "/media/brand/logo-ivory.webp",
+    "logoInk": "/media/brand/logo-ink.webp",
+    "monoIvory": "/media/brand/mono-ivory.webp",
+    "monoInk": "/media/brand/mono-ink.webp"
+  },
+  "media": {
+    "hero-film": {
+      "type": "video",
+      "orientation": "vertical",
+      "webm": "/media/video/hero-film.webm",
+      "mp4": "/media/video/hero-film.mp4",
+      "poster": "/media/poster/hero-film.webp",
+      "alt": "Detalle de pedrería roja sobre el cuerpo de un vestido, luz cálida en movimiento y silueta completa",
+      "source": "Video C (montaje: cuerpo 11.4–14.6 s, movimiento 2.0–5.2 s, silueta 5.0–8.6 s)",
+      "dressSlug": "el-movimiento-del-fuego"
+    },
+    "firma-negro": {
+      "type": "video",
+      "orientation": "vertical",
+      "webm": "/media/video/firma-negro.webm",
+      "mp4": "/media/video/firma-negro.mp4",
+      "poster": "/media/poster/firma-negro.webp",
+      "alt": "Vestido negro con abertura alta y hombros emplumados en una pasarela al aire libre",
+      "source": "Video A (2.5–11 s)",
+      "dressSlug": "noir-sculpte"
+    },
+    "cristal-plata": {
+      "type": "video",
+      "orientation": "vertical",
+      "webm": "/media/video/cristal-plata.webm",
+      "mp4": "/media/video/cristal-plata.mp4",
+      "poster": "/media/poster/cristal-plata.webp",
+      "alt": "Vestido halter plateado cubierto de cristales frente a un telón oscuro",
+      "source": "Video B (0–9 s)",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "cristal-giro": {
+      "type": "video",
+      "orientation": "vertical",
+      "webm": "/media/video/cristal-giro.webm",
+      "mp4": "/media/video/cristal-giro.mp4",
+      "poster": "/media/poster/cristal-giro.webp",
+      "alt": "Vestido de cristales visto de espalda y de cuerpo completo bajo luz azul",
+      "source": "Video B (9–18 s)",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "fuego-rojo": {
+      "type": "video",
+      "orientation": "vertical",
+      "webm": "/media/video/fuego-rojo.webm",
+      "mp4": "/media/video/fuego-rojo.mp4",
+      "poster": "/media/poster/fuego-rojo.webp",
+      "alt": "Vestido rojo sirena con aplicaciones de cristal en hombros y escote, luces cálidas",
+      "source": "Video C (4.8–11.8 s)",
+      "dressSlug": "el-movimiento-del-fuego"
+    },
+    "corona-roja": {
+      "type": "video",
+      "orientation": "vertical",
+      "webm": "/media/video/corona-roja.webm",
+      "mp4": "/media/video/corona-roja.mp4",
+      "poster": "/media/poster/corona-roja.webp",
+      "alt": "Mujer con corona y vestido rojo de hombros descubiertos bordado con cristales",
+      "source": "Video D (0–8 s)",
+      "dressSlug": "gala-roja"
+    },
+    "angulo-01": {
+      "type": "image",
+      "src": "/media/still/angulo-01.webp",
+      "alt": "Vestido de cristales visto de frente",
+      "source": "Video B, 5.2 s",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "angulo-02": {
+      "type": "image",
+      "src": "/media/still/angulo-02.webp",
+      "alt": "Vestido de cristales visto en tres cuartos",
+      "source": "Video B, 8.2 s",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "angulo-03": {
+      "type": "image",
+      "src": "/media/still/angulo-03.webp",
+      "alt": "Vestido de cristales visto de espalda",
+      "source": "Video B, 10.4 s",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "angulo-04": {
+      "type": "image",
+      "src": "/media/still/angulo-04.webp",
+      "alt": "Vestido de cristales en silueta completa",
+      "source": "Video B, 14.6 s",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "detalle-fuego": {
+      "type": "image",
+      "src": "/media/still/detalle-fuego.webp",
+      "alt": "El movimiento del fuego: aplicaciones rojas que enmarcan el escote",
+      "source": "Video C, 9.2 s",
+      "dressSlug": "el-movimiento-del-fuego"
+    },
+    "detalle-corona": {
+      "type": "image",
+      "src": "/media/still/detalle-corona.webp",
+      "alt": "Gala roja: escote de hombros descubiertos bordado con cristales, con corona",
+      "source": "Video D, 6.2 s",
+      "dressSlug": "gala-roja"
+    },
+    "silueta-negro": {
+      "type": "image",
+      "src": "/media/still/silueta-negro.webp",
+      "alt": "Silueta de vestido negro con hombros emplumados",
+      "source": "Video A, 4.0 s",
+      "dressSlug": "noir-sculpte"
+    },
+    "noir-01": {
+      "type": "image",
+      "src": "/media/photo/noir-01-md.webp",
+      "full": "/media/photo/noir-01.webp",
+      "alt": "Noir Sculpté: vestido negro de gala con hombros escultóricos y abertura alta, de cuerpo completo",
+      "source": "Folleto editorial vestido negro, p. 2",
+      "dressSlug": "noir-sculpte"
+    },
+    "noir-02": {
+      "type": "image",
+      "src": "/media/photo/noir-02-md.webp",
+      "full": "/media/photo/noir-02.webp",
+      "alt": "Noir Sculpté: vestido negro con corona, hombros elevados y abertura frontal",
+      "source": "Folleto editorial vestido negro, p. 1",
+      "dressSlug": "noir-sculpte"
+    },
+    "noir-03": {
+      "type": "image",
+      "src": "/media/photo/noir-03-md.webp",
+      "full": "/media/photo/noir-03.webp",
+      "alt": "Noir Sculpté junto a una escalera de caracol, con banda de certamen",
+      "source": "Folleto editorial vestido negro, p. 3",
+      "dressSlug": "noir-sculpte"
+    },
+    "noir-04": {
+      "type": "image",
+      "src": "/media/photo/noir-04-md.webp",
+      "full": "/media/photo/noir-04.webp",
+      "alt": "Noir Sculpté de perfil en escalera, hombros con transparencias y flecos",
+      "source": "Folleto editorial vestido negro, p. 3",
+      "dressSlug": "noir-sculpte"
+    },
+    "cristal-look01": {
+      "type": "image",
+      "src": "/media/photo/cristal-look01-md.webp",
+      "full": "/media/photo/cristal-look01.webp",
+      "alt": "Arquitectura de cristal: vestido plateado asimétrico con un hombro descubierto",
+      "source": "Folleto diseños plateados, Look 01",
+      "dressSlug": "arquitectura-de-cristal"
+    },
+    "cristal-look01-detalle": {
+      "type": "image",
+      "src": "/media/photo/cristal-look01-detalle-md.webp",
+      "full": "/media/photo/cristal-look01-detalle.webp",
+      "alt": "Arquitectura de cristal: bandas diagonales y aplicaciones plateadas",
+      "source": "Folleto diseños plateados, Look 01 detalle",
+      "dressSlug": "arquitectura-de-cristal"
+    },
+    "luz-look02": {
+      "type": "image",
+      "src": "/media/photo/luz-look02-md.webp",
+      "full": "/media/photo/luz-look02.webp",
+      "alt": "Luz en movimiento: vestido plateado halter largo hasta el piso",
+      "source": "Folleto diseños plateados, Look 02",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "luz-frente": {
+      "type": "image",
+      "src": "/media/photo/luz-frente-md.webp",
+      "full": "/media/photo/luz-frente.webp",
+      "alt": "Luz en movimiento visto de frente",
+      "source": "Folleto diseños plateados, Look 02 frente",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "luz-perfil": {
+      "type": "image",
+      "src": "/media/photo/luz-perfil-md.webp",
+      "full": "/media/photo/luz-perfil.webp",
+      "alt": "Luz en movimiento visto de perfil",
+      "source": "Folleto diseños plateados, Look 02 perfil",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "luz-espalda": {
+      "type": "image",
+      "src": "/media/photo/luz-espalda-md.webp",
+      "full": "/media/photo/luz-espalda.webp",
+      "alt": "Luz en movimiento visto de espalda",
+      "source": "Folleto diseños plateados, Look 02 espalda",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "luz-detalle": {
+      "type": "image",
+      "src": "/media/photo/luz-detalle-md.webp",
+      "full": "/media/photo/luz-detalle.webp",
+      "alt": "Luz en movimiento: escote halter y aplicaciones reflectantes",
+      "source": "Folleto diseños plateados, Look 02 detalle",
+      "dressSlug": "luz-en-movimiento"
+    },
+    "perla-escalera": {
+      "type": "image",
+      "src": "/media/photo/perla-escalera-md.webp",
+      "full": "/media/photo/perla-escalera.webp",
+      "alt": "Perlas del Pacífico: vestido corto marfil-perlado con flecos, de cuerpo completo bajando una escalinata iluminada",
+      "source": "Ficha técnica vestido perlas y flecos, p. 3",
+      "dressSlug": "perlas-del-pacifico"
+    },
+    "perla-detalle": {
+      "type": "image",
+      "src": "/media/photo/perla-detalle-md.webp",
+      "full": "/media/photo/perla-detalle.webp",
+      "alt": "Perlas del Pacífico: busto, hombros y mangas cubiertos de perlas, cuentas y cristales, frente a la escalinata",
+      "source": "Ficha técnica vestido perlas y flecos, p. 1",
+      "dressSlug": "perlas-del-pacifico"
+    },
+    "perla-baranda": {
+      "type": "image",
+      "src": "/media/photo/perla-baranda-md.webp",
+      "full": "/media/photo/perla-baranda.webp",
+      "alt": "Perlas del Pacífico: cuerpo completo apoyada en el barandal de la escalinata, flecos en movimiento",
+      "source": "Ficha técnica vestido perlas y flecos, p. 3",
+      "dressSlug": "perlas-del-pacifico"
+    }
+  },
+  "hero": {
+    "film": "hero-film",
+    "still": "perla-escalera",
+    "kicker": "Alta costura · México",
+    "title": "RENÉ FOSADO",
+    "subtitle": "MÉXICO",
+    "ctaPrimary": "Explorar colección",
+    "ctaSecondary": "Solicitar cita",
+    "caption": "El movimiento del fuego"
+  },
+  "firma": {
+    "eyebrow": "I — La Firma",
+    "title": "La Firma",
+    "paragraphs": [
+      "René Fosado es un diseñador mexicano especializado en vestidos de gala y de ceremonia.",
+      "Su firma, René Fosado México, crea piezas a medida para novias, quinceañeras y reinas de belleza."
+    ],
+    "signature": "Pedrería que dibuja el escote, da volumen a los hombros o se suelta en flecos.",
+    "film": "firma-negro",
+    "still": "detalle-fuego",
+    "caption": "Noir Sculpté",
+    "stillCaption": "El movimiento del fuego"
+  },
+  "angulos": {
+    "eyebrow": "Estudio de movimiento",
+    "title": "Luz en movimiento",
+    "dress": "luz-en-movimiento",
+    "frames": [
+      {
+        "media": "angulo-01",
+        "label": "Frente",
+        "line": "Escote profundo halter, hombros descubiertos."
+      },
+      {
+        "media": "angulo-02",
+        "label": "Tres cuartos",
+        "line": "Líneas densas de aplicaciones reflectantes."
+      },
+      {
+        "media": "angulo-03",
+        "label": "Espalda",
+        "line": "Espalda parcialmente descubierta."
+      },
+      {
+        "media": "angulo-04",
+        "label": "Silueta",
+        "line": "Plata claro con reflejos fríos y cálidos."
+      }
+    ]
+  },
+  "collections": [
+    {
+      "slug": "novias",
+      "numeral": "I",
+      "name": "Novias",
+      "line": "El día en que todo se mira.",
+      "palette": {
+        "bg": "#1A1916",
+        "accent": "#EDE6DA"
+      },
+      "cover": null
+    },
+    {
+      "slug": "xv-anos",
+      "numeral": "II",
+      "name": "XV años",
+      "line": "Una noche que se vuelve memoria.",
+      "palette": {
+        "bg": "#0C1322",
+        "accent": "#A9BBDA"
+      },
+      "cover": null
+    },
+    {
+      "slug": "reinas",
+      "numeral": "III",
+      "name": "Reinas de belleza y certámenes",
+      "line": "Piezas para la pasarela y la corona.",
+      "palette": {
+        "bg": "#240B0C",
+        "accent": "#D9C7A7"
+      },
+      "cover": "perla-baranda"
+    },
+    {
+      "slug": "gala",
+      "numeral": "IV",
+      "name": "Gala",
+      "line": "La entrada como declaración.",
+      "palette": {
+        "bg": "#141210",
+        "accent": "#C9B48E"
+      },
+      "cover": "noir-02"
+    },
+    {
+      "slug": "piezas-especiales",
+      "numeral": "V",
+      "name": "Piezas especiales",
+      "line": "Lo que no cabe en una categoría.",
+      "palette": {
+        "bg": "#1E160E",
+        "accent": "#CDA56A"
+      },
+      "cover": null
+    }
+  ],
+  "dresses": [
+    {
+      "slug": "perlas-del-pacifico",
+      "name": "Perlas del Pacífico",
+      "collection": "reinas",
+      "palette": {
+        "bg": "#241B12",
+        "accent": "#E8D9BC",
+        "tone": "marfil perla"
+      },
+      "summary": "Miss World · Maryely Leal (México) · Hyderabad, India · mayo 2025",
+      "details": "Perlas colocadas a mano siguiendo el contorno de la cintura; hileras de perlas en la falda que oscilan con cada paso.",
+      "materials": null,
+      "inspiration": "Inspirado en el océano Pacífico.",
+      "credits": [
+        {
+          "label": "Portadora",
+          "value": "Maryely Leal (México)"
+        },
+        {
+          "label": "Certamen",
+          "value": "Miss World, 72.ª edición — competencia Top Model"
+        },
+        {
+          "label": "Sede",
+          "value": "Trident Hyderabad, India"
+        },
+        {
+          "label": "Fecha",
+          "value": "Mayo de 2025"
+        },
+        {
+          "label": "World Designer Award",
+          "value": "Sesión publicada el 21 de mayo de 2025"
+        }
+      ],
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 30%",
+      "media": {
+        "main": "perla-escalera",
+        "video": null,
+        "views": [
+          {
+            "label": "Detalle",
+            "media": "perla-detalle"
+          },
+          {
+            "label": "Lateral",
+            "media": "perla-baranda"
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          }
+        ]
+      },
+      "description": "Vestido de gala de alta costura, corto (mini), marfil-perlado: minivestido de malla transparente de manga larga.",
+      "features": [
+        {
+          "label": "Silueta",
+          "value": "Entallada, cintura definida"
+        },
+        {
+          "label": "Escote",
+          "value": "Barco"
+        },
+        {
+          "label": "Mangas",
+          "value": "Largas, ajustadas, con ligera apertura en el puño"
+        },
+        {
+          "label": "Superficie",
+          "value": "Completamente cubierta de perlas, cuentas y cristales; mayor densidad en busto, hombros y mangas"
+        },
+        {
+          "label": "Falda",
+          "value": "Corta, con flecos largos de abalorios que oscilan al caminar"
+        },
+        {
+          "label": "Cuerpo",
+          "value": "De lectura tipo corsetería"
+        },
+        {
+          "label": "Paleta visible",
+          "value": "Marfil, perla, cristal iridiscente, reflejos cálidos"
+        }
+      ],
+      "parts": null,
+      "history": null,
+      "subtitle": "Vestido perlado con flecos",
+      "star": true
+    },
+    {
+      "slug": "noir-sculpte",
+      "name": "Noir Sculpté",
+      "collection": "gala",
+      "palette": {
+        "bg": "#121110",
+        "accent": "#C9B48E",
+        "tone": "negro"
+      },
+      "summary": "Silueta de impacto. Elegancia en movimiento.",
+      "description": "Diseño de gala de línea larga, con hombros estructurados, detalles de brillo y transparencias, y abertura alta frontal.",
+      "details": null,
+      "materials": null,
+      "inspiration": null,
+      "features": [
+        {
+          "label": "Color",
+          "value": "Negro"
+        },
+        {
+          "label": "Silueta",
+          "value": "Entallada"
+        },
+        {
+          "label": "Largo",
+          "value": "Largo, asimétrico"
+        },
+        {
+          "label": "Escote",
+          "value": "Hombros descubiertos"
+        },
+        {
+          "label": "Volumen",
+          "value": "Hombros escultóricos"
+        },
+        {
+          "label": "Abertura",
+          "value": "Alta, en la pierna"
+        },
+        {
+          "label": "Acabado",
+          "value": "Brillo y flecos finos"
+        }
+      ],
+      "parts": [
+        {
+          "label": "Cuerpo",
+          "value": "Corsetería visualmente estructurada con zonas traslúcidas."
+        },
+        {
+          "label": "Hombros",
+          "value": "Adornos elevados con transparencias, flecos y brillo."
+        },
+        {
+          "label": "Falda",
+          "value": "Panel largo con abertura alta y caída fluida."
+        }
+      ],
+      "credits": null,
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 30%",
+      "media": {
+        "main": "noir-01",
+        "video": "firma-negro",
+        "views": [
+          {
+            "label": "Frontal",
+            "media": "noir-02"
+          },
+          {
+            "label": "Escalera",
+            "media": "noir-03"
+          },
+          {
+            "label": "Perfil",
+            "media": "noir-04"
+          },
+          {
+            "label": "Movimiento",
+            "media": "silueta-negro"
+          }
+        ]
+      },
+      "history": null,
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "el-movimiento-del-fuego",
+      "name": "El movimiento del fuego",
+      "collection": "reinas",
+      "palette": {
+        "bg": "#300E08",
+        "accent": "#E2552F",
+        "tone": "rojo fuego"
+      },
+      "summary": "Gisell Guevara, representante de Chihuahua · agosto 2026",
+      "details": "Rojo. Aplicaciones que nacen en la cintura, enmarcan el escote y se abren sobre los hombros; el motivo se repite en los puños.",
+      "materials": null,
+      "inspiration": null,
+      "credits": [
+        {
+          "label": "Portadora",
+          "value": "Gisell Guevara, representante de Chihuahua"
+        },
+        {
+          "label": "Fecha",
+          "value": "Agosto de 2026"
+        }
+      ],
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 35%",
+      "media": {
+        "main": "detalle-fuego",
+        "video": "fuego-rojo",
+        "views": [
+          {
+            "label": "Frontal",
+            "media": null
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          },
+          {
+            "label": "Lateral",
+            "media": null
+          },
+          {
+            "label": "Bordado",
+            "media": null
+          }
+        ]
+      },
+      "description": null,
+      "features": null,
+      "parts": null,
+      "history": null,
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "gala-roja",
+      "name": "Gala roja",
+      "collection": "gala",
+      "palette": {
+        "bg": "#2A0B0C",
+        "accent": "#D0423C",
+        "tone": "rojo"
+      },
+      "summary": "Eduarda Braum · Cassandra García Olea · Monterrey y Santiago, Nuevo León",
+      "details": "Pedrería que desciende del escote a la cintura en punta; falda con abertura lateral.",
+      "materials": null,
+      "inspiration": null,
+      "credits": [
+        {
+          "label": "Portadora",
+          "value": "Eduarda Braum, Miss Supranational 2025"
+        },
+        {
+          "label": "Sesión",
+          "value": "Monterrey"
+        },
+        {
+          "label": "Portadora",
+          "value": "Cassandra García Olea (Morelos)"
+        },
+        {
+          "label": "Certamen",
+          "value": "Miss México — ronda de preguntas de las cinco finalistas"
+        },
+        {
+          "label": "Sede",
+          "value": "Santiago, Nuevo León"
+        },
+        {
+          "label": "Fecha",
+          "value": "30 de noviembre de 2025"
+        }
+      ],
+      "publication": "Revista Miss Estado de México, abril de 2026, p. 79",
+      "originalPost": null,
+      "focal": "50% 35%",
+      "media": {
+        "main": "detalle-corona",
+        "video": "corona-roja",
+        "views": [
+          {
+            "label": "Frontal",
+            "media": null
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          },
+          {
+            "label": "Lateral",
+            "media": null
+          },
+          {
+            "label": "Bordado",
+            "media": null
+          }
+        ]
+      },
+      "description": null,
+      "features": null,
+      "parts": null,
+      "history": [
+        "Sesión en Monterrey con Eduarda Braum, Miss Supranational 2025.",
+        "30 de noviembre de 2025, Santiago, Nuevo León: Cassandra García Olea (Morelos) lo lleva en la ronda de preguntas de las cinco finalistas de Miss México. Esa noche fue coronada Miss México."
+      ],
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "luz-en-movimiento",
+      "name": "Luz en movimiento",
+      "collection": "gala",
+      "palette": {
+        "bg": "#0E1318",
+        "accent": "#C7D3DE",
+        "tone": "plata claro"
+      },
+      "summary": "Look 02 · vestido plateado halter",
+      "description": "Largo entallado hasta el piso.",
+      "details": null,
+      "materials": null,
+      "inspiration": null,
+      "features": [
+        {
+          "label": "Color",
+          "value": "Plata claro con reflejos fríos y cálidos"
+        },
+        {
+          "label": "Silueta",
+          "value": "Larga, entallada hasta el piso"
+        },
+        {
+          "label": "Escote",
+          "value": "Profundo, halter; hombros descubiertos"
+        },
+        {
+          "label": "Espalda",
+          "value": "Parcialmente descubierta"
+        }
+      ],
+      "parts": [
+        {
+          "label": "Brillo",
+          "value": "Líneas densas de aplicaciones reflectantes en motivos curvos y verticales."
+        }
+      ],
+      "credits": null,
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 25%",
+      "media": {
+        "main": "luz-look02",
+        "video": "cristal-plata",
+        "views": [
+          {
+            "label": "Frente",
+            "media": "luz-frente"
+          },
+          {
+            "label": "Perfil",
+            "media": "luz-perfil"
+          },
+          {
+            "label": "Espalda",
+            "media": "luz-espalda"
+          },
+          {
+            "label": "Detalle",
+            "media": "luz-detalle"
+          }
+        ]
+      },
+      "history": null,
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "arquitectura-de-cristal",
+      "name": "Arquitectura de cristal",
+      "collection": "gala",
+      "palette": {
+        "bg": "#16181B",
+        "accent": "#C9CED4",
+        "tone": "plata metálico"
+      },
+      "summary": "Look 01 · vestido plateado asimétrico",
+      "description": "Gala largo, estilo pageant. Silueta entallada de trazado asimétrico.",
+      "details": null,
+      "materials": null,
+      "inspiration": null,
+      "features": [
+        {
+          "label": "Color",
+          "value": "Plata metálico"
+        },
+        {
+          "label": "Silueta",
+          "value": "Entallada, de trazado asimétrico"
+        },
+        {
+          "label": "Hombros",
+          "value": "Un hombro descubierto; banda caída en el brazo opuesto"
+        },
+        {
+          "label": "Abertura",
+          "value": "Frontal lateral pronunciada"
+        }
+      ],
+      "parts": [
+        {
+          "label": "Trazo",
+          "value": "Bandas diagonales."
+        },
+        {
+          "label": "Brillo",
+          "value": "Aplicaciones reflectantes plateadas en hileras; elementos colgantes en la zona inferior."
+        }
+      ],
+      "credits": null,
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 25%",
+      "media": {
+        "main": "cristal-look01",
+        "video": null,
+        "views": [
+          {
+            "label": "Detalle",
+            "media": "cristal-look01-detalle"
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          },
+          {
+            "label": "Lateral",
+            "media": null
+          }
+        ]
+      },
+      "history": null,
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "noche-estrellada",
+      "name": "Noche estrellada",
+      "collection": "xv-anos",
+      "palette": {
+        "bg": "#0B1220",
+        "accent": "#9DB2D6",
+        "tone": "azul noche"
+      },
+      "summary": "XV años · marzo 2026",
+      "details": "Corpiño negro con destellos en el escote que se dispersan hacia la cintura; falda de gran volumen.",
+      "materials": null,
+      "inspiration": null,
+      "credits": [
+        {
+          "label": "Ocasión",
+          "value": "XV años"
+        },
+        {
+          "label": "Fecha",
+          "value": "Marzo de 2026"
+        },
+        {
+          "label": "Proceso",
+          "value": "Bocetos y vestido"
+        }
+      ],
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 35%",
+      "media": {
+        "main": null,
+        "video": null,
+        "views": [
+          {
+            "label": "Bocetos",
+            "media": null
+          },
+          {
+            "label": "Frontal",
+            "media": null
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          },
+          {
+            "label": "Lateral",
+            "media": null
+          },
+          {
+            "label": "Bordado",
+            "media": null
+          }
+        ]
+      },
+      "description": null,
+      "features": null,
+      "parts": null,
+      "history": null,
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "gala-cosmo",
+      "name": "Gala Cosmo",
+      "collection": "gala",
+      "palette": {
+        "bg": "#121614",
+        "accent": "#A9B8AE",
+        "tone": "jade gris"
+      },
+      "summary": "Querétaro · septiembre 2026",
+      "details": null,
+      "materials": null,
+      "inspiration": null,
+      "credits": [
+        {
+          "label": "Portadora",
+          "value": "Representante del Estado de México, Miss México"
+        },
+        {
+          "label": "Lugar",
+          "value": "Querétaro"
+        },
+        {
+          "label": "Fecha",
+          "value": "Septiembre de 2026"
+        }
+      ],
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 35%",
+      "media": {
+        "main": null,
+        "video": null,
+        "views": [
+          {
+            "label": "Frontal",
+            "media": null
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          },
+          {
+            "label": "Lateral",
+            "media": null
+          },
+          {
+            "label": "Bordado",
+            "media": null
+          }
+        ]
+      },
+      "description": null,
+      "features": null,
+      "parts": null,
+      "history": null,
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "carnaval-de-huauchinango",
+      "name": "Carnaval de Huauchinango",
+      "collection": "piezas-especiales",
+      "palette": {
+        "bg": "#21170E",
+        "accent": "#CDA56A",
+        "tone": "ámbar"
+      },
+      "summary": "Sierra Norte de Puebla · febrero 2026",
+      "details": null,
+      "materials": null,
+      "inspiration": null,
+      "credits": [
+        {
+          "label": "Ocasión",
+          "value": "Desfile del Carnaval de Huauchinango"
+        },
+        {
+          "label": "Lugar",
+          "value": "Sierra Norte de Puebla"
+        },
+        {
+          "label": "Fecha",
+          "value": "Febrero de 2026"
+        }
+      ],
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 35%",
+      "media": {
+        "main": null,
+        "video": null,
+        "views": [
+          {
+            "label": "Frontal",
+            "media": null
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          },
+          {
+            "label": "Lateral",
+            "media": null
+          },
+          {
+            "label": "Bordado",
+            "media": null
+          }
+        ]
+      },
+      "description": null,
+      "features": null,
+      "parts": null,
+      "history": null,
+      "subtitle": null,
+      "star": false
+    },
+    {
+      "slug": "wonderful-teen-international",
+      "name": "Wonderful Teen International",
+      "collection": "reinas",
+      "palette": {
+        "bg": "#1C1316",
+        "accent": "#D8B4B0",
+        "tone": "rosa"
+      },
+      "summary": "Mónica Navarro (México) · El Salvador · noviembre 2026",
+      "details": "Traje de noche para la gran final.",
+      "materials": null,
+      "inspiration": null,
+      "credits": [
+        {
+          "label": "Portadora",
+          "value": "Mónica Navarro (México)"
+        },
+        {
+          "label": "Momento",
+          "value": "Gran final — traje de noche"
+        },
+        {
+          "label": "Sede",
+          "value": "El Salvador"
+        },
+        {
+          "label": "Fecha",
+          "value": "Noviembre de 2026"
+        }
+      ],
+      "publication": null,
+      "originalPost": null,
+      "focal": "50% 35%",
+      "media": {
+        "main": null,
+        "video": null,
+        "views": [
+          {
+            "label": "Frontal",
+            "media": null
+          },
+          {
+            "label": "Posterior",
+            "media": null
+          },
+          {
+            "label": "Lateral",
+            "media": null
+          },
+          {
+            "label": "Bordado",
+            "media": null
+          }
+        ]
+      },
+      "description": null,
+      "features": null,
+      "parts": null,
+      "history": null,
+      "subtitle": null,
+      "star": false
+    }
+  ],
+  "pasarela": {
+    "eyebrow": "III — Pasarela digital",
+    "title": "Pasarela",
+    "line": "Un recorrido, pieza por pieza.",
+    "film": "cristal-giro",
+    "caption": "Luz en movimiento"
+  },
+  "galeria": {
+    "eyebrow": "IV — Galería",
+    "title": "Galería",
+    "sequence": [
+      {
+        "type": "dress",
+        "slug": "perlas-del-pacifico"
+      },
+      {
+        "type": "dress",
+        "slug": "noir-sculpte"
+      },
+      {
+        "type": "video",
+        "media": "fuego-rojo"
+      },
+      {
+        "type": "dress",
+        "slug": "gala-roja"
+      },
+      {
+        "type": "rest",
+        "text": "Mirar despacio."
+      },
+      {
+        "type": "dress",
+        "slug": "luz-en-movimiento"
+      },
+      {
+        "type": "dress",
+        "slug": "arquitectura-de-cristal"
+      },
+      {
+        "type": "video",
+        "media": "corona-roja"
+      },
+      {
+        "type": "dress",
+        "slug": "noche-estrellada"
+      },
+      {
+        "type": "video",
+        "media": "firma-negro"
+      },
+      {
+        "type": "rest",
+        "text": "La luz también se borda."
+      },
+      {
+        "type": "dress",
+        "slug": "el-movimiento-del-fuego"
+      },
+      {
+        "type": "dress",
+        "slug": "gala-cosmo"
+      },
+      {
+        "type": "dress",
+        "slug": "carnaval-de-huauchinango"
+      },
+      {
+        "type": "video",
+        "media": "cristal-plata"
+      },
+      {
+        "type": "dress",
+        "slug": "wonderful-teen-international"
+      }
+    ]
+  },
+  "atelier": {
+    "eyebrow": "V — El Atelier",
+    "title": "El Atelier",
+    "line": "Cada pieza se construye a medida.",
+    "steps": [
+      {
+        "name": "Bocetos",
+        "line": "La silueta empieza en una línea."
+      },
+      {
+        "name": "Materiales",
+        "line": "Cada pieza elige su luz."
+      },
+      {
+        "name": "Patronaje",
+        "line": "El cuerpo como medida exacta."
+      },
+      {
+        "name": "Corte",
+        "line": "Precisión antes del brillo."
+      },
+      {
+        "name": "Bordado",
+        "line": "Pedrería que dibuja el escote, da volumen a los hombros o se suelta en flecos."
+      },
+      {
+        "name": "Confección",
+        "line": "La pieza toma forma."
+      },
+      {
+        "name": "Pruebas",
+        "line": "A medida, sobre quien la llevará."
+      },
+      {
+        "name": "Acabados",
+        "line": "El último detalle también se mira."
+      },
+      {
+        "name": "Resultado",
+        "line": "Una entrada que se recuerda."
+      }
+    ]
+  },
+  "designer": {
+    "eyebrow": "VI — El Diseñador",
+    "title": "El Diseñador",
+    "name": "Luis René Fosado Méndez",
+    "paragraphs": [
+      "René Fosado es un diseñador mexicano especializado en vestidos de gala y de ceremonia.",
+      "Luis René Fosado Méndez, ingeniero químico de formación, generación 2015–2019 del Instituto de Estudios Superiores en Ingeniería.",
+      "En Tlaxcala combina el diseño de vestuario con la dirección estatal de Miss Petite; impulsa proyectos sociales de las participantes."
+    ],
+    "quote": "Una corona en la cabeza solamente es fierro sin una misión",
+    "portrait": null
+  },
+  "press": {
+    "eyebrow": "VII — Prensa y Pasarelas",
+    "title": "Prensa y Pasarelas",
+    "runways": [
+      {
+        "date": "Mayo 2025",
+        "event": "Miss World",
+        "place": "Hyderabad, India",
+        "note": "Perlas del Pacífico · Maryely Leal (México) · competencia Top Model, 72.ª edición",
+        "dress": "perlas-del-pacifico"
+      },
+      {
+        "date": "30 nov 2025",
+        "event": "Miss México",
+        "place": "Santiago, Nuevo León",
+        "note": "Gala roja · Cassandra García Olea (Morelos) · ronda de preguntas de las cinco finalistas",
+        "dress": "gala-roja"
+      },
+      {
+        "date": "Febrero 2026",
+        "event": "Carnaval de Huauchinango",
+        "place": "Sierra Norte de Puebla",
+        "note": "Desfile",
+        "dress": "carnaval-de-huauchinango"
+      },
+      {
+        "date": "Septiembre 2026",
+        "event": "Gala Cosmo",
+        "place": "Querétaro",
+        "note": "Representante del Estado de México, Miss México",
+        "dress": "gala-cosmo"
+      },
+      {
+        "date": "Octubre 2026",
+        "event": "Miss Petite México",
+        "place": "Tlaxcala",
+        "note": "Vestuario de la apertura en traje de baño y de las representantes de Tlaxcala en la entrevista con el jurado",
+        "dress": null
+      },
+      {
+        "date": "Noviembre 2026",
+        "event": "Wonderful Teen International",
+        "place": "El Salvador",
+        "note": "Mónica Navarro (México) · traje de noche de la gran final",
+        "dress": "wonderful-teen-international"
+      }
+    ],
+    "articles": [
+      {
+        "date": "Abril 2026",
+        "outlet": "Revista Miss Estado de México",
+        "note": "Edición especial · créditos de vestuario pp. 62–63 · fotografía p. 79",
+        "dress": "gala-roja"
+      },
+      {
+        "date": "24 sep 2026",
+        "outlet": "Periódico Enfoque",
+        "note": "Crónica de ViveTlaxcala · declaraciones sobre Miss Petite México"
+      }
+    ]
+  },
+  "citas": {
+    "eyebrow": "VIII — Citas privadas",
+    "title": "Citas privadas",
+    "line": "Una conversación a puerta cerrada para comenzar su pieza.",
+    "eventTypes": [
+      "Boda",
+      "XV años",
+      "Certamen de belleza",
+      "Gala",
+      "Otro"
+    ],
+    "dressTypes": [
+      "Novia",
+      "XV años",
+      "Certamen",
+      "Gala",
+      "Pieza especial"
+    ]
+  },
+  "estelar": {
+    "eyebrow": "Pieza estelar · Miss World 2025",
+    "dress": "perlas-del-pacifico",
+    "steps": [
+      "Minivestido marfil-perlado de malla transparente.",
+      "Perlas colocadas a mano siguiendo el contorno de la cintura.",
+      "Escote barco; mangas largas ajustadas.",
+      "Hileras en la falda que oscilan con cada paso.",
+      "Inspirado en el océano Pacífico."
+    ],
+    "main": "perla-escalera",
+    "detail": "perla-detalle",
+    "lateral": "perla-baranda"
+  }
+}

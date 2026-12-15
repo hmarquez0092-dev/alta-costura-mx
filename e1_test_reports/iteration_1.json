@@ -1,0 +1,31 @@
+{
+  "passed": 9,
+  "failed": 1,
+  "retest_needed": true,
+  "bugs": [
+    {
+      "severity": "high",
+      "title": "Mobile (390px) Pasarela: video pieces show black/empty frames (media height 0)",
+      "criterion": "JRN-8/9/25: mobile 390px - no black frames",
+      "evidence": "Check mobile-menu-swipe-overflow failed twice (same result on rerun). After swiping to 04/10 Gala roja, the panel shows only a dark background. The poster IMG is loaded (complete, naturalWidth 540) but its wrapper DIV is 0px tall: DIV[relative overflow-hidden absolute inset-0] (h=0) inside DIV[absolute inset-0] (h=473). Affected panels: noir-sculpte, el-movimiento-del-fuego, gala-roja, luz-en-movimiento (all video media). Image-only panels (perlas-del-pacifico, arquitectura-de-cristal) render at 473px. Likely cause: FilmVideo.jsx:45 always adds 'relative overflow-hidden' and MediaPlate.jsx:29/44/46 passes className='absolute inset-0'; Tailwind's 'relative' wins, so the wrapper collapses to 0px. Backend is healthy: GET /api/content 200 (pytest test_tscheck_content passed). Screenshot: /root/.emergent/automation_output/20261215_074920_422/mobile-menu-swipe-overflow-swiped.png"
+    }
+  ],
+  "action_items": [
+    {"type": "note", "detail": "Desktop Pasarela: the indicator reads 10 / 10 while panel 07 is still centered right after a fast scroll to the end of the pin (scrub lag). This is minor and does not count as a bug."},
+    {"type": "note", "detail": "The overlay shows the date as 'Mayo de 2025', not 'mayo 2025'. The content matches the requirement."},
+    {"type": "note", "detail": "The same 0px-height wrapper bug may also affect other places that use MediaPlate with video media (gallery, collections) and should be checked after the fix."},
+    {"type": "info", "detail": "Settings were restored after testing: whatsapp is empty and instagram is the preset value (GET /api/settings confirmed)."}
+  ],
+  "checks": [
+    {"criterion": "JRN-19/20/22/23: admin (API)", "name": "test_tscheck_admin_settings.py", "lane": "backend", "status": "passed", "evidence": "POST /api/admin/login with wrong password -> 401 'Contraseña incorrecta'; PUT /api/settings with no token -> 401; whatsapp '12ab' -> 422 'Número inválido'; valid number -> 200 and is saved; original settings restored"},
+    {"criterion": "JRN-16/26: verified content (API)", "name": "test_tscheck_content.py", "lane": "backend", "status": "passed", "evidence": "GET /api/content 200 contains Miss World, Maryely Leal, Hyderabad, Eduarda Braum, Cassandra García Olea and the quote"},
+    {"criterion": "JRN-1/2/3/4: hero + videos + pause", "name": "hero-videos-pause", "lane": "browser", "status": "passed", "evidence": "Run through the preview ingress URL. Hero is full viewport. All 11 videos have autoplay/muted/loop/playsinline, no controls, and a poster. Only the hero video has a src at first load. Pause/Reanudar toggles and pauses all videos. The CTAs scroll to Colecciones and Citas."},
+    {"criterion": "JRN-6/7/10/11: desktop sections", "name": "desktop-sections-pasarela-galeria", "lane": "browser", "status": "passed", "evidence": "All sections are present and there are 5 collections. Collection cards are not covered on fresh load. The Pasarela indicator goes from 01/10 to 10/10. Gallery: Reinas shows 3 items, Todos shows 16, Novias shows 'material pendiente'. The first run failed because of my script (scroll math ignored the pin spacer), not the app."},
+    {"criterion": "JRN-8/9/25: mobile 390px", "name": "mobile-menu-swipe-overflow", "lane": "browser", "status": "failed", "evidence": "Menu opens and closes on link click. Swipe updates the indicator to 04/10. No horizontal overflow (390/390). FAIL: video panels show a black frame because the media height is 0px (see bugs)."},
+    {"criterion": "JRN-12/13/14/15: dress experience", "name": "dress-overlay-zoom-consultar", "lane": "browser", "status": "passed", "evidence": "/vestido/perlas-del-pacifico shows Miss World, Maryely Leal, Hyderabad and 'Mayo de 2025', with no empty labels. Zoom opens and closes with Esc. Closing returns to the same scroll position (11141 -> 11141). Consultar prefills diseño = 'Perlas del Pacífico'."},
+    {"criterion": "JRN-16/26: verified content", "name": "prensa-verified-content", "lane": "browser", "status": "passed", "evidence": "6 runway events and 2 press items are shown. The quote is present. Gala roja credits Eduarda Braum and Cassandra García Olea."},
+    {"criterion": "JRN-17/18/21: WhatsApp form", "name": "whatsapp-form-submit", "lane": "browser", "status": "passed", "evidence": "Empty name and bad email show Spanish errors. With no number set, the form shows 'Canal de citas en configuración' and opens 0 popups. With the number set, it opens exactly 1 popup to wa.me/5212221234567?text=... containing all fields, and the site tab stays put. Settings were restored."},
+    {"criterion": "JRN-19/20/22/23: admin UI", "name": "admin-settings-footer", "lane": "browser", "status": "passed", "evidence": "Wrong password shows 'Contraseña incorrecta'. '12ab' shows 'Número inválido'. Save works. The footer shows the Instagram link and hides empty socials. Settings were restored."},
+    {"criterion": "JRN-24: no dead links", "name": "no-dead-links", "lane": "browser", "status": "passed", "evidence": "All 8 nav links scroll. There are no empty or missing anchors. The Aviso de privacidad page opens and the back link returns home."}
+  ]
+}

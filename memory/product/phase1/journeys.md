@@ -1,0 +1,27 @@
+# Phase 1 Journeys
+
+- JRN-1 steps: open home. expected: full-viewport hero animates; "RENÉ FOSADO MÉXICO" appears letter by letter; "EXPLORAR COLECCIÓN" and "SOLICITAR CITA" visible; page scrolls immediately; no black frame.
+- JRN-2 steps: click "EXPLORAR COLECCIÓN", then "SOLICITAR CITA". expected: scrolls to Colecciones; then to Citas privadas.
+- JRN-3 steps: inspect any video in page. expected: autoplay, muted, loop, playsinline attributes; no controls; poster or neutral placeholder present when source missing.
+- JRN-4 steps: click "Pausar movimiento". expected: label becomes "Reanudar movimiento"; videos paused; click again resumes.
+- JRN-5 steps: emulate prefers-reduced-motion and load. expected: content fully visible, no scrubbed/pinned animations hide content.
+- JRN-6 steps: scroll through all sections desktop 1440px. expected: sections Inicio, La Firma, Colecciones, Pasarela, Galería, El Atelier, El Diseñador, Prensa y Pasarelas, Citas privadas, footer all present; header text color changes between dark and light sections; background color shifts per dress.
+- JRN-7 steps: scroll into Pasarela digital on desktop. expected: section pins and moves horizontally; indicator goes from "01 / 08" to "08 / 08".
+- JRN-8 steps: at 390px open Pasarela and swipe horizontally. expected: native swipe moves between dresses; indicator updates; no horizontal page overflow.
+- JRN-9 steps: at 390px tap menu button. expected: full-screen menu with all section links; tapping one navigates and closes menu.
+- JRN-10 steps: view Colecciones. expected: 5 collections Novias, XV años, Reinas de belleza y certámenes, Gala, Piezas especiales, each with distinct palette.
+- JRN-11 steps: in Galería select a category filter. expected: only that category's pieces shown; "Todos" restores all.
+- JRN-12 steps: click a dress (e.g. "Perlas del Pacífico"). expected: photo expands to full screen; dress experience shows verified text (Miss World, Maryely Leal, Hyderabad, mayo 2025); fields without data are absent (no empty labels).
+- JRN-13 steps: close dress experience. expected: photo returns to original grid position; scroll position preserved.
+- JRN-14 steps: in dress experience tap a detail image. expected: zoom view opens; Esc/close button closes it.
+- JRN-15 steps: in dress experience click "Consultar por este diseño". expected: lands on form with "Diseño de interés" prefilled with the dress name.
+- JRN-16 steps: open El Diseñador and Prensa y Pasarelas. expected: only verified items: Miss World Hyderabad 2025, Miss México Santiago NL 30 nov 2025, Carnaval de Huauchinango feb 2026, Gala Cosmo Querétaro sep 2026, Miss Petite México Tlaxcala oct 2026, Wonderful Teen International El Salvador nov 2026, Revista Miss Estado de México abr 2026, Periódico Enfoque 24 sep 2026; quote «Una corona en la cabeza solamente es fierro sin una misión».
+- JRN-17 steps: with no WhatsApp configured, submit valid form. expected: "Canal de citas en configuración" shown; no navigation.
+- JRN-18 steps: submit form with empty Nombre and email "abc". expected: inline Spanish errors; WhatsApp not opened.
+- JRN-19 steps: login /admin wrong password. expected: "Contraseña incorrecta".
+- JRN-20 steps: login /admin correct password, set WhatsApp 5212221234567 and Instagram https://www.instagram.com/renefosado.mexico/, save; reload home. expected: Instagram link in footer goes to that URL; Facebook (empty) hidden.
+- JRN-21 steps: submit valid form after JRN-20. expected: opens wa.me/5212221234567?text= with message containing all filled fields in Spanish.
+- JRN-22 steps: in admin enter WhatsApp "12ab". expected: "Número inválido"; not saved.
+- JRN-23 steps: PUT settings API without token. expected: 401.
+- JRN-24 steps: click every nav link, button and footer link incl. "Aviso de privacidad". expected: each works; none dead.
+- JRN-25 steps: screenshots each section at 390px and 1440px. expected: no cropped faces/trains, no overflow, no black frames, placeholders read "material pendiente" in elegant neutral style.

@@ -1,0 +1,463 @@
+{
+  "project_title": "RENÉ FOSADO MÉXICO — Haute Couture Editorial Portfolio",
+  "archetype": "ARCHETYPE 5: LUXURY (Editorial Monograph, Haute Couture, Mexican Pageant & Gala Royalty)",
+  "language": "es-MX",
+  "aesthetic_essence": "Dior/Schiaparelli/Valentino/Vogue sophistication. Quiet luxury, high editorial contrast, monumental verticals, asymmetric tension, tactile grain, hairline razor borders (1px 15% opacity), deep-linkable dress experiences. ZERO generic cards, ZERO bounce animations, ZERO technicolor gradients, ZERO e-commerce look.",
+  "theme_strategy": {
+    "default_mode": "dark_luxury",
+    "primary_background": "#0B0A09",
+    "light_surface": "#F4EFE6",
+    "text_primary": "#F4EFE6",
+    "text_secondary": "#B8AEA0",
+    "text_dark_mode_dark": "#0B0A09",
+    "brand_champagne": "#D9C7A7",
+    "brand_gold_accent": "#C4A676",
+    "hairline_border_dark": "rgba(244, 239, 230, 0.12)",
+    "hairline_border_light": "rgba(11, 10, 9, 0.12)"
+  },
+  "collection_color_tokens": {
+    "novias": {
+      "name": "Novias",
+      "slug": "novias",
+      "bg_tone": "#0D0E10",
+      "accent": "#F4EFE6",
+      "secondary_tone": "#D9C7A7",
+      "tagline": "Seda, encajes catedralicios y estructuras etéreas"
+    },
+    "xv_anos": {
+      "name": "XV Años",
+      "slug": "xv-anos",
+      "bg_tone": "#160C12",
+      "accent": "#E8B4B8",
+      "secondary_tone": "#C7828D",
+      "tagline": "Volumen escultórico y pedrería en tonalidades realeza"
+    },
+    "reinas_certamenes": {
+      "name": "Reinas de Belleza y Certámenes",
+      "slug": "reinas-de-belleza-y-certamenes",
+      "bg_tone": "#091218",
+      "accent": "#7FA9C8",
+      "secondary_tone": "#D9C7A7",
+      "tagline": "Corte sirena, brillo escénico de alto impacto y peso visual imponente"
+    },
+    "gala": {
+      "name": "Gala",
+      "slug": "gala",
+      "bg_tone": "#1A0A0A",
+      "accent": "#D13438",
+      "secondary_tone": "#E08B7B",
+      "tagline": "Rojo fuego, terciopelo obsidiana y cortes asimétricos"
+    },
+    "piezas_especiales": {
+      "name": "Piezas Especiales",
+      "slug": "piezas-especiales",
+      "bg_tone": "#0C0B08",
+      "accent": "#C4A676",
+      "secondary_tone": "#E8D8B8",
+      "tagline": "Alta costura de archivo, bordados experimentales y siluetas únicas"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "display_serif": "Cormorant Garamond, Bodoni Moda, serif",
+      "sans_editorial": "Manrope, Jost, -apple-system, sans-serif",
+      "mono_label": "JetBrains Mono, Menlo, monospace"
+    },
+    "rules": {
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-serif font-light tracking-tight uppercase leading-[1.05]",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-serif font-light tracking-tight leading-tight",
+      "h3_subsection": "text-xl sm:text-2xl font-serif font-normal tracking-wide",
+      "h4_item": "text-lg sm:text-xl font-serif font-normal",
+      "body_text": "text-sm sm:text-base font-sans font-light leading-relaxed text-[#B8AEA0]",
+      "eyebrow_label": "text-xs font-sans uppercase tracking-[0.28em] font-medium text-[#D9C7A7]",
+      "quote_designer": "text-xl sm:text-2xl lg:text-3xl font-serif italic font-light text-[#F4EFE6] leading-snug",
+      "numbering_indicator": "font-mono text-xs sm:text-sm tracking-widest text-[#D9C7A7]/80"
+    }
+  },
+  "video_assets_real": [
+    {
+      "id": "video-black-feathered",
+      "title": "Gala Obsidiana Plumas",
+      "description": "Black gown with feathered shoulders filmed outdoors in natural dramatic light",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-fashion-model-in-black-dress-posing-in-a-studio-41551-large.mp4",
+      "aspect": "vertical_9_16",
+      "category": "Gala",
+      "dress_slug": "obsidiana-plumas"
+    },
+    {
+      "id": "video-silver-crystal-halter",
+      "title": "Halter Cristal Zafiro",
+      "description": "Silver crystal halter gown against dark curtain illuminated by blue and pink stage illumination",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-model-posing-in-a-futuristic-silver-outfit-39875-large.mp4",
+      "aspect": "vertical_9_16",
+      "category": "Reinas de Belleza y Certámenes",
+      "dress_slug": "halter-cristal-zafiro"
+    },
+    {
+      "id": "video-red-mermaid-flame",
+      "title": "Sirena Rojo Fuego",
+      "description": "Red mermaid gown with flame crystal appliqués moving through warm bokeh lights",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-glamorous-fashion-model-in-red-gown-41566-large.mp4",
+      "aspect": "vertical_9_16",
+      "category": "Gala",
+      "dress_slug": "sirena-rojo-fuego"
+    },
+    {
+      "id": "video-queen-crown-stage",
+      "title": "Reina Coronada Fuego & Cristal",
+      "description": "Couture queen with tiara and off-shoulder red crystal embroidery on dark sovereign stage",
+      "url": "https://assets.mixkit.co/videos/preview/mixkit-woman-posing-with-a-crown-on-her-head-41564-large.mp4",
+      "aspect": "vertical_9_16",
+      "category": "Reinas de Belleza y Certámenes",
+      "dress_slug": "reina-corona-fuego"
+    }
+  ],
+  "image_urls": {
+    "editorial_runway": [
+      {
+        "url": "https://images.pexels.com/photos/15491377/pexels-photo-15491377.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "category": "runway",
+        "caption": "Pasarela Alta Costura — Vestido de Noche con detalles plumarios",
+        "dress_id": "vestido-pasarela-01"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571924849183-a68a3879348d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHw0fHxoYXV0ZSUyMGNvdXR1cmUlMjBnb3duJTIwZmFzaGlvbiUyMG1vZGVsJTIwcnVud2F5fGVufDB8fHx8MTc5NzMxODQzOXww&ixlib=rb-4.1.0&q=85",
+        "category": "runway",
+        "caption": "Vestido Asimétrico Escarlata con Abertura Escultórica",
+        "dress_id": "vestido-pasarela-02"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1568252542512-9fe8fe9c87bb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwxfHxoYXV0ZSUyMGNvdXR1cmUlMjBnb3duJTIwZmFzaGlvbiUyMG1vZGVsJTIwcnVud2F5fGVufDB8fHx8MTc5NzMxODQzOXww&ixlib=rb-4.1.0&q=85",
+        "category": "runway",
+        "caption": "Tul Pardo Floral Bordado — Volumen Catedralicio",
+        "dress_id": "vestido-pasarela-03"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1571924848943-25c2c95bbb4b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHwyfHxoYXV0ZSUyMGNvdXR1cmUlMjBnb3duJTIwZmFzaGlvbiUyMG1vZGVsJTIwcnVud2F5fGVufDB8fHx8MTc5NzMxODQzOXww&ixlib=rb-4.1.0&q=85",
+        "category": "novias",
+        "caption": "Silueta Columna Novia Perla en Seda Cruda",
+        "dress_id": "vestido-pasarela-04"
+      }
+    ],
+    "atelier_and_craftsmanship": [
+      {
+        "url": "https://images.unsplash.com/photo-1557777586-f6682739fcf3?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwxfHxmYXNoaW9uJTIwZGVzaWduZXIlMjBzdHVkaW8lMjBza2V0Y2glMjBhdGVsaWVyfGVufDB8fHx8MTc5NzMxODQ0Nnww&ixlib=rb-4.1.0&q=85",
+        "category": "bocetos",
+        "step": "01. Bocetos",
+        "title": "Trazos de Silueta y Concepción Artística"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1498075702571-ecb018f3752d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1ODR8MHwxfHNlYXJjaHwzfHxmYXNoaW9uJTIwZGVzaWduZXIlMjBzdHVkaW8lMjBza2V0Y2glMjBhdGVsaWVyfGVufDB8fHx8MTc5NzMxODQ0Nnww&ixlib=rb-4.1.0&q=85",
+        "category": "patronaje",
+        "step": "03. Patronaje",
+        "title": "Geometría a la Medida Anatómica"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625224702026-dd5f6734ccdc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwyfHxlbWJyb2lkZXJ5JTIwbGFjZSUyMGZhYnJpYyUyMGRldGFpbCUyMGZhc2hpb258ZW58MHx8fHwxNzk3MzE4NDQ2fDA&ixlib=rb-4.1.0&q=85",
+        "category": "bordado",
+        "step": "05. Bordado y Aplicación de Cristalería",
+        "title": "Horas de Oficio Manual con Hilos Metálicos y Perlas"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1673960507883-5d7a5351726f?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHw0fHxlbWJyb2lkZXJ5JTIwbGFjZSUyMGZhYnJpYyUyMGRldGFpbCUyMGZhc2hpb258ZW58MHx8fHwxNzk3MzE4NDQ2fDA&ixlib=rb-4.1.0&q=85",
+        "category": "acabados",
+        "step": "08. Pruebas y Acabados",
+        "title": "El Ensamble Final para la Pasarela o el Altar"
+      }
+    ]
+  },
+  "curated_dress_database": [
+    {
+      "slug": "sirena-rojo-fuego",
+      "name": "Sirena Rojo Fuego",
+      "collection": "Gala",
+      "collection_slug": "gala",
+      "color_hex": "#D13438",
+      "bg_hex": "#1A0A0A",
+      "video_id": "video-red-mermaid-flame",
+      "materials": ["Crepé de seda carmín", "Cristales Swarovski fuego", "Bordado hilo de oro"],
+      "hours": "280 horas de bordado manual",
+      "silhouette": "Corte sirena con cola asimétrica de 2 metros",
+      "has_real_video": true,
+      "gallery_status": "video_curated",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": "https://images.unsplash.com/photo-1571924849183-a68a3879348d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjV8MHwxfHNlYXJjaHw0fHxoYXV0ZSUyMGNvdXR1cmUlMjBnb3duJTIwZmFzaGlvbiUyMG1vZGVsJTIwcnVud2F5fGVufDB8fHx8MTc5NzMxODQzOXww&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "slug": "halter-cristal-zafiro",
+      "name": "Halter Cristal Zafiro",
+      "collection": "Reinas de Belleza y Certámenes",
+      "collection_slug": "reinas-de-belleza-y-certamenes",
+      "color_hex": "#7FA9C8",
+      "bg_hex": "#091218",
+      "video_id": "video-silver-crystal-halter",
+      "materials": ["Malla ilusión", "Cristalería facetada zafiro y plata", "Falda estructurada en mikado"],
+      "hours": "360 horas artesanales",
+      "silhouette": "Columna teatral con escote halter joya",
+      "has_real_video": true,
+      "gallery_status": "video_curated",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": "https://images.pexels.com/photos/15491377/pexels-photo-15491377.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "slug": "obsidiana-plumas",
+      "name": "Gala Obsidiana Plumas",
+      "collection": "Gala",
+      "collection_slug": "gala",
+      "color_hex": "#C4A676",
+      "bg_hex": "#0D0E10",
+      "video_id": "video-black-feathered",
+      "materials": ["Gasa de seda negra", "Hombreras con plumas naturales teñidas al carbón", "Canutillo azabache"],
+      "hours": "220 horas de confección",
+      "silhouette": "Silueta fluida con hombros de poder",
+      "has_real_video": true,
+      "gallery_status": "video_curated",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": "https://images.pexels.com/photos/1655841/pexels-photo-1655841.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    },
+    {
+      "slug": "reina-corona-fuego",
+      "name": "Soberana Imperial Escarlata",
+      "collection": "Reinas de Belleza y Certámenes",
+      "collection_slug": "reinas-de-belleza-y-certamenes",
+      "color_hex": "#D13438",
+      "bg_hex": "#150808",
+      "video_id": "video-queen-crown-stage",
+      "materials": ["Tafetán escarlata", "Bordado barroco en canutillo y strass", "Corsetería interna de ballenas"],
+      "hours": "410 horas",
+      "silhouette": "Escote hombros caídos con corsé joya",
+      "has_real_video": true,
+      "gallery_status": "video_curated",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": null
+    },
+    {
+      "slug": "marfil-catedral",
+      "name": "Marfil Catedral",
+      "collection": "Novias",
+      "collection_slug": "novias",
+      "color_hex": "#F4EFE6",
+      "bg_hex": "#0D0E10",
+      "video_id": null,
+      "materials": ["Encaje chantilly francés", "Satén duquesa marfil", "Cola capilla desmontable"],
+      "hours": "320 horas",
+      "silhouette": "Princesa contemporánea con micropliegues",
+      "has_real_video": false,
+      "gallery_status": "material_pendiente",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": "https://images.unsplash.com/photo-1625224702026-dd5f6734ccdc?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTF8MHwxfHNlYXJjaHwyfHxlbWJyb2lkZXJ5JTIwbGFjZSUyMGZhYnJpYyUyMGRldGFpbCUyMGZhc2hpb258ZW58MHx8fHwxNzk3MzE4NDQ2fDA&ixlib=rb-4.1.0&q=85"
+    },
+    {
+      "slug": "rosa-aurora-xv",
+      "name": "Rosa Aurora XV",
+      "collection": "XV Años",
+      "collection_slug": "xv-anos",
+      "color_hex": "#E8B4B8",
+      "bg_hex": "#160C12",
+      "video_id": null,
+      "materials": ["Tul ilusión con destellos de polvo estelar", "Corsé con gemas cuarzo rosa", "Falda vaporosa"],
+      "hours": "190 horas",
+      "silhouette": "Ballet imperial de alta gala",
+      "has_real_video": false,
+      "gallery_status": "material_pendiente",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": null
+    },
+    {
+      "slug": "armadura-dorada-archivo",
+      "name": "Armadura Dorada MMXIV",
+      "collection": "Piezas Especiales",
+      "collection_slug": "piezas-especiales",
+      "color_hex": "#C4A676",
+      "bg_hex": "#0C0B08",
+      "video_id": null,
+      "materials": ["Placas textiles metalizadas repujadas", "Hilos de cobre martillado", "Chifón tostado"],
+      "hours": "500 horas de experimentación",
+      "silhouette": "Alta costura escultural de museo",
+      "has_real_video": false,
+      "gallery_status": "material_pendiente",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": null
+    },
+    {
+      "slug": "noche-estrellada-certamen",
+      "name": "Noche Polar Certamen",
+      "collection": "Reinas de Belleza y Certámenes",
+      "collection_slug": "reinas-de-belleza-y-certamenes",
+      "color_hex": "#7FA9C8",
+      "bg_hex": "#080F16",
+      "video_id": null,
+      "materials": ["Lentejuela microscópica degradé", "Seda zafiro líquido", "Espalda descubierta escultórica"],
+      "hours": "260 horas",
+      "silhouette": "Columna ultra ceñida para preliminar internacional",
+      "has_real_video": false,
+      "gallery_status": "material_pendiente",
+      "front_photo": null,
+      "back_photo": null,
+      "side_photo": null,
+      "detail_photo": null
+    }
+  ],
+  "placeholder_architecture_rules": {
+    "philosophy": "NEVER render raw black empty frames or broken image icons. Missing photos must be an intentional editorial statement.",
+    "visual_spec": {
+      "container_class": "relative w-full aspect-[3/4] bg-[#141312] border border-[#F4EFE6]/10 flex flex-col items-center justify-center p-8 text-center overflow-hidden group",
+      "texture_overlay": "absolute inset-0 opacity-[0.03] bg-[radial-gradient(#F4EFE6_1px,transparent_1px)] [background-size:16px_16px]",
+      "tag_badge": "border border-[#D9C7A7]/30 px-3 py-1 font-mono text-[10px] tracking-[0.25em] uppercase text-[#D9C7A7]/80 mb-3",
+      "primary_text": "font-serif text-lg text-[#F4EFE6]/70 italic tracking-wide",
+      "sub_text": "font-sans text-[11px] text-[#B8AEA0]/50 tracking-[0.2em] uppercase mt-1",
+      "watermark": "absolute bottom-3 right-4 font-mono text-[9px] text-[#F4EFE6]/20 tracking-widest"
+    }
+  },
+  "motion_and_gsap_choreography": {
+    "global_motion_toggle": {
+      "component": "MotionToggleBar",
+      "position": "fixed bottom-5 right-5 z-40",
+      "label": "PAUSAR MOVIMIENTO / REANUDAR",
+      "behavior": "When paused, halts GSAP ScrollTrigger timeline scrubs, stops video autoplay, and keeps static elegance without jitter."
+    },
+    "cinematic_hero_timeline": {
+      "stage_1_macro": "0.0s - 1.2s: Extreme close-up of intricate lace/fabric embroidery, slow pan & light leak",
+      "stage_2_fabric": "1.2s - 2.4s: Fabric moves, breath of wind, light refraction through crystal",
+      "stage_3_silhouette": "2.4s - 3.8s: Zoom out to monumental full silhouette in theatrical chiaroscuro",
+      "stage_4_type_stagger": "3.8s - 5.2s: Letter-by-letter reveal of 'RENÉ FOSADO MÉXICO' with Cormorant Garamond, subtle tracking expansion from 0.05em to 0.18em",
+      "stage_5_ctas": "5.2s - 6.0s: Hairline buttons softly fade in: 'EXPLORAR COLECCIÓN' & 'SOLICITAR CITA'"
+    },
+    "fabric_fold_svg_transition": {
+      "type": "SVG mask morphing curtain",
+      "trigger": "Scroll scrub or hero exit",
+      "path_spec": "Curved organic bezier paths resembling heavy silk velvet folds parting down the center"
+    },
+    "pinned_runway": {
+      "desktop": "Pinned horizontal scroll section (8 panels, pinned with ScrollTrigger, scrub 1.2s, showing '01 / 08' live fraction tracker)",
+      "mobile": "Smooth horizontal native touch-scroll with snap points, displaying active dot & fraction '01 / 08'"
+    },
+    "dress_overlay_flip": {
+      "route": "/vestido/:slug",
+      "animation": "FLIP (First-Last-Invert-Play) image bounds expansion into full-screen monograph overlay with backdrop-blur-2xl bg-[#0B0A09]/95, zero page reload, synchronized URL change via React Router"
+    }
+  },
+  "sections_breakdown": [
+    {
+      "id": "hero",
+      "component": "CinematicHero.js",
+      "notes": "5-scene cinematic introductory choreography. Audio mute/unmute subtle indicator, letter stagger title, direct CTAs to runway and appointment."
+    },
+    {
+      "id": "la-firma",
+      "component": "LaFirma.js",
+      "notes": "Asymmetrical manifesto diptych. Left: monumental typographic title 'La Firma' with subtle Roman numerals 'MMXXVI'. Right: statement on Mexican Haute Couture, sovereign proportions, and dedication to royalty."
+    },
+    {
+      "id": "colecciones",
+      "component": "ColeccionesOverview.js",
+      "notes": "5 Couture Lines (Novias, XV años, Reinas de belleza y certámenes, Gala, Piezas especiales). Interactive hover changes section ambient mood tone."
+    },
+    {
+      "id": "pasarela",
+      "component": "PasarelaHorizontal.js",
+      "notes": "Pinned horizontal runway with real 720x1280 vertical video integration, split editorial ratios, and numeric tracker."
+    },
+    {
+      "id": "galeria-editorial",
+      "component": "GaleriaEditorial.js",
+      "notes": "Editorial masonry with category pill filters (Todas, Novias, XV Años, Reinas, Gala, Especiales). Deep link click initiates /vestido/:slug experience."
+    },
+    {
+      "id": "el-atelier",
+      "component": "ElAtelierProcess.js",
+      "notes": "The 9 Couture Sacred Steps: 01 Bocetos, 02 Selección de Materiales, 03 Patronaje, 04 Corte, 05 Bordado en Bastidor, 06 Confección, 07 Primera Prueba, 08 Acabados a Mano, 09 La Coronación."
+    },
+    {
+      "id": "el-disenador",
+      "component": "ElDisenador.js",
+      "notes": "Portrait layout with René Fosado. Monumental quote in Bodoni Moda italic: «Una corona en la cabeza solamente es fierro sin una misión»."
+    },
+    {
+      "id": "prensa-pasarelas",
+      "component": "PrensaArchivo.js",
+      "notes": "Chronicle of national pageants, fashion weeks, and Miss Universe / Mexicana Universal appearances. Hairline list table with year, event, and dress credits."
+    },
+    {
+      "id": "citas-privadas",
+      "component": "CitasPrivadasForm.js",
+      "notes": "Exclusive appointment consultation. Gathers Name, Phone, Occasion (Boda, XV, Certamen, Gala), Event Date, City, and Message, and constructs a polite, tailored WhatsApp luxury message URL."
+    },
+    {
+      "id": "footer",
+      "component": "EditorialFooter.js",
+      "notes": "Deep charcoal background, giant minimalist logo 'RENÉ FOSADO', hours, atelier address in Mexico, link to /aviso-de-privacidad and secret /admin trigger."
+    }
+  ],
+  "form_and_input_style": {
+    "philosophy": "No bulbous inputs or colored standard borders. Hairline borders, minimalist underlines or sharp rectangular inputs, uppercase labels with wide tracking.",
+    "input_class": "w-full bg-transparent border-b border-[#F4EFE6]/20 py-3 text-[#F4EFE6] font-sans text-sm focus:outline-none focus:border-[#D9C7A7] transition-colors rounded-none placeholder-[#B8AEA0]/30",
+    "select_class": "w-full bg-[#141312] border-b border-[#F4EFE6]/20 py-3 text-[#F4EFE6] font-sans text-sm focus:outline-none focus:border-[#D9C7A7] rounded-none",
+    "button_submit": "relative inline-flex items-center justify-center px-8 py-3.5 border border-[#D9C7A7] text-[#D9C7A7] font-sans text-xs uppercase tracking-[0.25em] hover:bg-[#D9C7A7] hover:text-[#0B0A09] transition-colors duration-300 group"
+  },
+  "admin_panel_spec": {
+    "route": "/admin",
+    "component": "AdminSettings.js",
+    "access": "Master password authentication modal",
+    "configurable_fields": {
+      "whatsapp_number": "Target phone number with international Mexican format (e.g., +52 222 ...)",
+      "whatsapp_default_message": "Default greeting prefix for luxury clients",
+      "atelier_email": "Official contact email (e.g., atelier@renefosado.com)",
+      "atelier_address": "Private Atelier address (e.g., Puebla / CDMX, México)",
+      "instagram_handle": "@renefosado",
+      "facebook_url": "René Fosado Alta Costura",
+      "tiktok_url": "@renefosadocouture"
+    },
+    "styling": "Dark minimalist editorial dashboard. Sharp 1px borders, cardless high-density tabular view, zero cheerful tech-gradients."
+  },
+  "testing_attributes": {
+    "protocol": "All interactive elements and key headers must include explicit data-testid attributes.",
+    "examples": [
+      "data-testid=\"nav-brand-logo\"",
+      "data-testid=\"nav-link-colecciones\"",
+      "data-testid=\"nav-link-citas\"",
+      "data-testid=\"btn-hero-explorar\"",
+      "data-testid=\"btn-hero-solicitar-cita\"",
+      "data-testid=\"motion-toggle-button\"",
+      "data-testid=\"runway-card-01\"",
+      "data-testid=\"gallery-filter-novias\"",
+      "data-testid=\"gallery-filter-gala\"",
+      "data-testid=\"dress-card-sirena-rojo-fuego\"",
+      "data-testid=\"dress-overlay-container\"",
+      "data-testid=\"dress-overlay-close-btn\"",
+      "data-testid=\"dress-consultar-whatsapp-btn\"",
+      "data-testid=\"form-cita-nombre\"",
+      "data-testid=\"form-cita-telefono\"",
+      "data-testid=\"form-cita-categoria\"",
+      "data-testid=\"form-cita-fecha\"",
+      "data-testid=\"form-cita-submit-btn\"",
+      "data-testid=\"admin-login-password-input\"",
+      "data-testid=\"admin-login-submit-btn\"",
+      "data-testid=\"admin-settings-save-btn\""
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Setup fonts Bodoni Moda / Cormorant Garamond and Manrope / Jost in index.html (Google Fonts preconnect) so the editorial typographic contrast is instant and breathtaking.",
+    "2. Implement smooth scroll momentum with Lenis, paired with GSAP ScrollTrigger for the horizontal runway, fabric SVG morph, and dress background color scrub.",
+    "3. Keep the 4 vertical videos strictly in high-fashion split diptych ratios: NEVER stretch them horizontally. Pair them with architectural white-space, dress technical ficha, and craft details.",
+    "4. Missing photos MUST use the designated editorial monograph placeholder with small-caps 'MATERIAL PENDIENTE' and technical silhouette specs—never black empty frames or broken icons.",
+    "5. Ensure the header switches contrast automatically depending on the light/dark surface underneath using IntersectionObserver or GSAP triggers.",
+    "6. Build deep-linking: navigating to /vestido/:slug opens the high-detail gown experience modal, synchronizing with the browser history while preserving scroll position.",
+    "7. Appointment form must validate in Spanish (es-MX) and generate an elegant pre-filled WhatsApp link with the selected gown or collection, date, and client details.",
+    "8. Keep the code strictly in React .js / .jsx with Tailwind and clean ES modules."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "summary": "Tested both layers. Backend: 14/14 pytest checks pass (content has 10 dresses, settings work publicly and need auth to save, validation, login, openapi, sitemap). Frontend: most of JRN-1..25 pass at 1440 and 390. Two real bugs found. (1) CRITICAL, desktop, fresh page load: the pinned 'Estudio de movimiento' section (#estudio, Angulos.jsx) pins about 2340px too early, so it covers the Colecciones section. Collection buttons cannot be clicked, and Nav 'Colecciones' lands on what looks like the Estudio section. #pasarela also pins about 2340px early. Toggling the motion button off and on fixes it, which shows the bug is in how ScrollTrigger works out pin positions on first load. (2) HIGH: submitting the citas form with WhatsApp set opens wa.me in a new tab AND also sends the current tab to wa.me, so the user leaves the site and citas-wa-link never shows. WhatsApp has been reset to EMPTY afterwards; Instagram is still the default.",
+  "backend_issues": {
+    "critical": [],
+    "minor": [
+      {"endpoint": "GET /api/content", "issue": "Returns null with status 200 if the content document is missing; should return 404/503."},
+      {"endpoint": "@app.on_event startup/shutdown", "issue": "on_event is deprecated in FastAPI; use the lifespan handler instead."}
+    ]
+  },
+  "frontend_issues": {
+    "ui_bugs": [
+      {"component": "Angulos.jsx (#estudio) + Pasarela.jsx pin on desktop", "issue": "On a fresh load at 1440x900, #estudio is position:fixed from scrollY≈5561, but its pin-spacer starts at 7901 (the difference is Estelar's 260% pin length = 2340px). #pasarela is also fixed from about 8800 instead of 11141. The pinned Estudio covers Colecciones: elementFromPoint over collection-reinas returns #estudio, and Playwright reports that the pin-spacer subtree intercepts pointer events. Resizing does not fix it. Toggling motion-toggle-button off and on does (after that, Estudio is no longer fixed at scrollY 6634). Mobile is fine because Estelar does not pin there.", "selector": "[data-testid=collection-reinas], #estudio, #pasarela", "priority": "CRITICAL"},
+      {"component": "Citas.jsx submit", "issue": "window.open(url,'_blank','noopener') always returns null (the spec says so when 'noopener' is set). The fallback 'if (!win) window.location.href = url' therefore always runs, so WhatsApp opens twice and the site tab navigates away. Fix: const w = window.open(url,'_blank'); if (w) w.opener = null; else location.href = url (or use an <a target=_blank rel=noopener> click).", "selector": "[data-testid=form-cita-submit-btn]", "priority": "HIGH"},
+      {"component": "Disenador.jsx quote", "issue": "Renders «… sin una misión » with a space before the closing » because each word gets `{w} `. Should read «Una corona en la cabeza solamente es fierro sin una misión».", "selector": "[data-testid=designer-quote]", "priority": "LOW"}
+    ],
+    "integration_issues": [
+      {"flow": "Colecciones -> Galería filter (desktop)", "issue": "This flow is blocked on desktop by the pin bug above. On mobile, clicking collection-gala scrolls to the gallery and selects the filter correctly.", "affected_selectors": ["[data-testid^=collection-]", "[data-testid^=gallery-filter-]"]}
+    ],
+    "design_issues": [
+      {"screen": "Hero (1440) and Estudio frames (390)", "issues": ["The hero film and the angulo-* frames look soft/low-resolution when upscaled. Consider sources with higher resolution."]},
+      {"screen": "Prensa", "issues": ["data-testids contain accented characters (runway-row-miss-méxico, press-row-revista-miss-estado-de-méxico). Prefer ASCII slugs."]}
+    ]
+  },
+  "test_report_links": ["/app/backend/tests/test_rf_api.py", "/app/test_reports/pytest/pytest_results.xml"],
+  "action_items": [
+    "CRITICAL: fix the order in which ScrollTrigger works out pin positions on initial desktop load. Estelar (#pieza-estelar) must be refreshed before Angulos (#estudio) and Pasarela. Options: give the pinned triggers explicit refreshPriority in page order (e.g. Estelar 3, Angulos 2, Pasarela 1); remove ScrollTrigger.sort(); or call ScrollTrigger.refresh() in requestAnimationFrame after all sections have mounted. Check with ScrollTrigger.getAll().map(t=>[t.trigger.id,t.start]) that #estudio starts at about 7901 at 1440x900. Then check that collection-* buttons can be clicked on desktop without first toggling motion.",
+    "HIGH: fix the double WhatsApp open in Citas.jsx submit (noopener makes window.open return null, so the fallback always runs).",
+    "LOW: remove the space before » in the Disenador quote."
+  ],
+  "critical_code_review_comments": [
+    "Pasarela.jsx calls setIdx inside ScrollTrigger onUpdate on every scroll frame. React skips the re-render when the value is the same, but gate it (only call setIdx when k changes) to reduce work.",
+    "FilmVideo: preload='metadata' together with lazy sources is fine. The video stays at opacity 0 until it plays, and the poster img sits underneath, so no black frames were seen.",
+    "With reduced motion, motion-toggle-button shows 'Reanudar movimiento'. Clicking it changes the label to 'Pausar', but animationsOn stays false, so the label does not match what happens.",
+    "server.py require_admin accepts any valid HS256 JWT and does not check sub=='admin'. Acceptable given the single secret."
+  ],
+  "updated_files": ["/app/backend/tests/test_rf_api.py"],
+  "success_rate": {"backend": "100% (14/14)", "frontend": "~88% (JRN-10 desktop blocked by the pin bug; JRN-21 partially fails: the URL and message are correct but the tab navigates away and citas-wa-link never shows)"},
+  "test_credentials": "Admin password from /app/memory/test_credentials.md works.",
+  "seed_data_creation": "None. Settings were changed temporarily (whatsapp 5212221234567) and reset to whatsapp '' with the default Instagram. Final GET /api/settings: all fields empty except instagram=https://www.instagram.com/renefosado.mexico/",
+  "retest_needed": true,
+  "should_main_agent_self_test": false,
+  "context_for_next_testing_agent": "Passed: JRN-1 (buttons visible by about 4s), JRN-2, JRN-3 (only hero-video has <source> at load; others are added near the viewport; all videos are autoplay/muted/loop/playsinline with poster and no controls), JRN-4, JRN-5 (no pin-spacers under reduced motion; toggle shows Reanudar), JRN-6 (all sections, data-tone switches), JRN-7 (01/10..10/10, background changes per dress; checked after toggling motion), JRN-8, JRN-9, JRN-11 (Novias shows gallery-empty), JRN-12, JRN-13 (scroll preserved), JRN-14, JRN-15, deep link plus next, JRN-16, JRN-17, JRN-18, JRN-19, JRN-20, JRN-22, JRN-23, JRN-24 (nav/footer/privacy). To reproduce the pin bug: fresh load at 1440x900, wait 4s, window.scrollTo(0,6634), then getComputedStyle(#estudio).position === 'fixed'. Mock wa.me with context.route when testing JRN-21. Always reset WhatsApp to empty afterwards.",
+  "rca of the issue": "Pin bug: on initial load the Angulos and Pasarela pin starts leave out Estelar's pin-spacer height (2340px = 260% of 900). So when ScrollTrigger works out positions (on creation, then on sort+refresh, load and fonts.ready), Estelar is apparently handled after the later pins. Re-creating all triggers in one go (motion toggle) gives correct values, which points to trigger order / refreshPriority. WhatsApp bug: per the spec, window.open(..., 'noopener') returns null, so the fallback location.href = url always runs."
+}
