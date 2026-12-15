@@ -97,8 +97,15 @@
                         },
                     });
                 }
-                if (window.requestIdleCallback) window.requestIdleCallback(initAnalytics, { timeout: 2500 });
-                else setTimeout(initAnalytics, 100);
+                // Defer the session recorder until there is an interaction to record.
+                // Public page views are independent of this optional integration.
+                const interactions = ["pointerdown", "keydown", "scroll", "touchstart"];
+                function scheduleRecorder() {
+                    interactions.forEach(type => window.removeEventListener(type, scheduleRecorder));
+                    if (window.requestIdleCallback) window.requestIdleCallback(initAnalytics, { timeout: 2500 });
+                    else setTimeout(initAnalytics, 100);
+                }
+                interactions.forEach(type => window.addEventListener(type, scheduleRecorder, { passive: true }));
             }, { once: true });
         </script>
     </body>
