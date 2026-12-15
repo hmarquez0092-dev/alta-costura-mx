@@ -10,7 +10,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const Panel = ({ dress, i, collection }) => (
   <article className="rw-panel flex w-screen shrink-0 snap-center flex-col justify-center px-6 pb-28 pt-24 lg:w-[72vw] lg:flex-row lg:items-center lg:gap-[5vw] lg:px-[4vw] lg:pb-0 lg:pt-0" data-testid={`runway-panel-${dress.slug}`}>
     <div className="order-2 mt-8 lg:order-1 lg:mt-0 lg:w-[38%]">
-      <p className="mono-num" style={{ color: dress.palette.accent }}>{pad(i + 1)} — {collection}</p>
+      <p className="mono-num" style={{ color: `color-mix(in srgb, ${dress.palette.accent} 76%, #F4EFE6)` }}>{pad(i + 1)} — {collection}</p>
       <h3 className="display mt-5 text-4xl sm:text-5xl lg:text-6xl">{dress.name}</h3>
       <p className="mt-5 max-w-sm font-serif text-xl italic text-ivory/70">{dress.summary}</p>
     </div>
@@ -85,11 +85,11 @@ export const Pasarela = () => {
             <p className="eyebrow text-champagne/80">{p.eyebrow}</p>
             <h2 className="display mt-8 text-6xl sm:text-7xl lg:text-[8rem]">{p.title}</h2>
             <p className="mt-6 font-serif text-2xl italic text-stone">{p.line}</p>
-            <p className="eyebrow mt-10 text-stone/60">{desktop ? "Continúa con el scroll" : "Desliza para recorrer"}</p>
+            <p className="eyebrow mt-10 text-stone/85">{desktop ? "Continúa con el scroll" : "Desliza para recorrer"}</p>
           </div>
           <figure className="mx-auto aspect-[9/16] h-[48svh] lg:mx-0 lg:h-[70svh]">
             <FilmVideo media={content.media[p.film]} position="50% 35%" className="h-full w-full" testid="pasarela-video" />
-            <figcaption className="eyebrow mt-3 text-stone/60">{p.caption}</figcaption>
+            <figcaption className="eyebrow mt-3 text-stone/85">{p.caption}</figcaption>
           </figure>
         </div>
         {dresses.map((d, i) => <Panel key={d.slug} dress={d} i={i} collection={colName(d.collection)} />)}
@@ -97,7 +97,7 @@ export const Pasarela = () => {
       </div>
       <div className="pointer-events-none absolute bottom-16 left-5 right-5 flex items-end justify-between md:left-10 md:right-10 lg:bottom-20 lg:left-[6vw] lg:right-[6vw]">
         <p className="display text-3xl lg:text-4xl" data-testid="runway-indicator" aria-live="polite">
-          {pad(idx + 1)} <span className="text-ivory/40">/ {pad(dresses.length)}</span>
+          {pad(idx + 1)} <span className="text-ivory/60">/ {pad(dresses.length)}</span>
         </p>
         <span className="mb-3 hidden h-px w-[30vw] bg-ivory/15 md:block">
           <span className="block h-full bg-champagne transition-[width] duration-700 ease-couture" style={{ width: `${((idx + 1) / dresses.length) * 100}%` }} />

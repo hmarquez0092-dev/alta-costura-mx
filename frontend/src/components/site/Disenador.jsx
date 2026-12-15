@@ -12,7 +12,7 @@ export const Disenador = () => {
 
   useSectionMotion(ref, (root) => {
     const words = root.querySelectorAll(".q-word");
-    gsap.fromTo(words, { opacity: 0.12 }, { opacity: 1, stagger: 0.1, ease: "none", scrollTrigger: { trigger: root.querySelector(".q-wrap"), start: "top 80%", end: "bottom 45%", scrub: true } });
+    gsap.fromTo(words, { opacity: 0.55 }, { opacity: 1, stagger: 0.1, ease: "none", scrollTrigger: { trigger: root.querySelector(".q-wrap"), start: "top 80%", end: "bottom 45%", scrub: true } });
   });
 
   return (

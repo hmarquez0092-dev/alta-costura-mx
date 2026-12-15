@@ -8,10 +8,10 @@ const slug = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCa
 const Row = ({ date, title, place, note, onOpen, testid }) => {
   const inner = (
     <>
-      <span className="mono-num text-ink/50 lg:pt-3">{date}</span>
+      <span className="mono-num text-ink/65 lg:pt-3">{date}</span>
       <span>
         <span className="display block text-3xl transition-transform duration-700 ease-couture group-hover:translate-x-2 lg:text-5xl">{title}</span>
-        {place && <span className="eyebrow mt-3 block text-ink/50">{place}</span>}
+        {place && <span className="eyebrow mt-3 block text-ink/65">{place}</span>}
       </span>
       <span className="font-serif text-lg italic leading-snug text-ink/70 lg:pt-2">{note}</span>
     </>
@@ -32,7 +32,7 @@ export const Prensa = () => {
   return (
     <section ref={ref} id="prensa" data-header="light" data-testid="section-prensa" className="relative bg-ivory text-ink">
       <div className="px-5 py-32 md:px-10 lg:px-[6vw] lg:py-48">
-        <p className="eyebrow text-ink/50" data-reveal="fade">{p.eyebrow}</p>
+        <p className="eyebrow text-ink/65" data-reveal="fade">{p.eyebrow}</p>
         <Words as="h2" text={p.title} className="display mt-8 block max-w-5xl text-6xl sm:text-7xl lg:text-[7rem]" />
         <h3 className="eyebrow mt-24 text-ink/60">Pasarelas y certámenes</h3>
         <div className="mt-6" data-testid="press-runways">

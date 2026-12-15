@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { whatsappLead } from "@/lib/analytics";
 import { useSite } from "@/context/SiteContext";
 import { useSectionMotion } from "@/hooks/useMotion";
 import { Words } from "@/components/site/Kinetic";
@@ -45,6 +46,7 @@ export const Citas = () => {
     const url = waUrl(settings.whatsapp, buildMessage(form));
     setStatus({ type: "sent", url });
     const win = window.open(url, "_blank");
+    whatsappLead();
     if (win) win.opener = null;
   };
 

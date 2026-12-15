@@ -1,30 +1,21 @@
-import { useEffect, useLayoutEffect } from "react";
-import { Outlet, useLocation } from "react-router-dom";
+import { lazy, Suspense, useEffect } from "react";
+import { Outlet } from "react-router-dom";
 import { useSite } from "@/context/SiteContext";
-import { ScrollTrigger, scrollToId, startLenis, stopLenis } from "@/lib/motion";
+import { ScrollTrigger, startLenis, stopLenis } from "@/lib/motion";
 import { Header } from "@/components/site/Header";
 import { MotionToggle } from "@/components/site/MotionToggle";
 import { Hero } from "@/components/site/Hero";
-import { LaFirma } from "@/components/site/LaFirma";
-import { Angulos } from "@/components/site/Angulos";
-import { Estelar } from "@/components/site/Estelar";
-import { Colecciones } from "@/components/site/Colecciones";
-import { Pasarela } from "@/components/site/Pasarela";
-import { Galeria } from "@/components/site/Galeria";
-import { Atelier } from "@/components/site/Atelier";
-import { Disenador } from "@/components/site/Disenador";
-import { Prensa } from "@/components/site/Prensa";
-import { Citas } from "@/components/site/Citas";
+import { sectionReady } from "@/lib/sectionReady";
 import { Footer } from "@/components/site/Footer";
+
+const CollectionSections = lazy(async () => {
+  await sectionReady("la-firma");
+  if (typeof document !== "undefined") document.documentElement.classList.add("sections-ready");
+  return import("./CollectionSections");
+});
 
 const Sections = () => {
   const { animationsOn } = useSite();
-  const { hash } = useLocation();
-
-  useLayoutEffect(() => {
-    const id = requestAnimationFrame(() => ScrollTrigger.refresh());
-    return () => cancelAnimationFrame(id);
-  }, [animationsOn]);
 
   useEffect(() => {
     if (animationsOn) startLenis();
@@ -34,25 +25,12 @@ const Sections = () => {
     return () => { window.removeEventListener("load", refresh); stopLenis(); };
   }, [animationsOn]);
 
-  useEffect(() => {
-    if (hash) setTimeout(() => scrollToId(hash.slice(1), true), 300);
-  }, [hash]);
-
   return (
     <>
       <Header />
       <main>
         <Hero />
-        <LaFirma />
-        <Estelar />
-        <Colecciones />
-        <Angulos />
-        <Pasarela />
-        <Galeria />
-        <Atelier />
-        <Disenador />
-        <Prensa />
-        <Citas />
+        <Suspense fallback={null}><CollectionSections /></Suspense>
       </main>
       <Footer />
     </>

@@ -83,7 +83,6 @@ const SettingsForm = ({ onLogout }) => {
 export default function Admin() {
   const [authed, setAuthed] = useState(null);
   useEffect(() => {
-    document.title = "Ajustes — René Fosado México";
     if (!getToken()) { setAuthed(false); return; }
     checkSession().then(() => setAuthed(true)).catch(() => { setToken(null); setAuthed(false); });
   }, []);

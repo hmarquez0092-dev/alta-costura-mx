@@ -24,6 +24,7 @@ export const Hero = () => {
 
   useLayoutEffect(() => {
     if (!animationsOn) return undefined;
+    let intro;
     const ctx = gsap.context(() => {
       const tl = gsap.timeline({ defaults: { ease: "expo.inOut" } });
       tl.fromTo(".hero-film", { clipPath: "inset(46% 41% 46% 41%)" }, { clipPath: "inset(20% 26% 20% 26%)", duration: 1.1, ease: "expo.out" }, 0)
@@ -34,12 +35,15 @@ export const Hero = () => {
         .fromTo(".hero-still", { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 1.3 }, 1.9)
         .fromTo(".hero-char", { yPercent: 115 }, { yPercent: 0, duration: 1.0, ease: "expo.out", stagger: 0.055 }, 2.1)
         .fromTo(".hero-fade", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 1, ease: "power3.out", stagger: 0.08 }, 3.0);
+      intro = tl;
       const st = { trigger: ref.current, start: "top top", end: "bottom top", scrub: true };
       gsap.to(".hero-film-layer", { yPercent: 16, ease: "none", scrollTrigger: st });
       gsap.to(".hero-type", { yPercent: -45, ease: "none", scrollTrigger: st });
       gsap.to(".hero-still-layer", { yPercent: -80, ease: "none", scrollTrigger: st });
     }, ref);
-    return () => ctx.revert();
+    const observer = new IntersectionObserver(([entry]) => intro.paused(!entry.isIntersecting));
+    observer.observe(ref.current);
+    return () => { observer.disconnect(); ctx.revert(); };
   }, [animationsOn]);
 
   return (
@@ -49,7 +53,7 @@ export const Hero = () => {
       {still && (
         <div className="hero-still-layer absolute bottom-[12vh] left-[38vw] hidden w-[11vw] lg:block">
           <div className="hero-still aspect-[4/5] overflow-hidden">
-            <img src={still.src} alt={still.alt} className="h-full w-full object-cover" style={{ objectPosition: "50% 25%" }} />
+            <img loading="lazy" decoding="async" src={still.src} alt={still.alt} className="h-full w-full object-cover" style={{ objectPosition: "50% 25%" }} />
           </div>
         </div>
       )}
