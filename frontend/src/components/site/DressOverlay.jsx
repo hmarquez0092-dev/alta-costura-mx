@@ -1,12 +1,12 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import { gsap, lockScroll, unlockScroll, scrollToId } from "@/lib/motion";
 import { useSite } from "@/context/SiteContext";
 import { MediaPlate } from "@/components/site/MediaPlate";
 import { FilmVideo } from "@/components/site/FilmVideo";
-import { ZoomView } from "@/components/site/ZoomView";
 import { DressBody } from "@/components/site/DressBody";
 
+const ZoomView = lazy(() => import("@/components/site/ZoomView").then(m => ({ default: m.ZoomView })));
 const rectInset = (r) => `inset(${r.top}px ${window.innerWidth - r.right}px ${window.innerHeight - r.bottom}px ${r.left}px)`;
 
 export const DressOverlay = () => {
@@ -27,13 +27,6 @@ export const DressOverlay = () => {
 
   useEffect(() => { lockScroll(); return unlockScroll; }, []);
   useEffect(() => { if (content && !dress) navigate("/", { replace: true }); }, [content, dress, navigate]);
-  useEffect(() => {
-    if (!dress) return undefined;
-    const prev = document.title;
-    document.title = `${dress.name} — René Fosado México`;
-    return () => { document.title = prev; };
-  }, [dress]);
-
   // FLIP-style expansion from the clicked plate to the full-screen stage.
   useLayoutEffect(() => {
     if (!dress || !animationsOn) return;
@@ -107,7 +100,7 @@ export const DressOverlay = () => {
           </span>
         </button>
         <div className="absolute inset-x-5 bottom-10 lg:bottom-auto lg:left-[56vw] lg:right-[6vw] lg:top-[30vh]">
-          <p className="dx-fade eyebrow" style={{ color: dress.palette.accent }}>{colName}</p>
+          <p className="dx-fade eyebrow" style={{ color: `color-mix(in srgb, ${dress.palette.accent} 76%, #F4EFE6)` }}>{colName}</p>
           <h1 className="dx-fade display mt-4 text-5xl sm:text-6xl lg:mt-8 lg:text-[6.2rem]" data-testid="dress-name">{dress.name}</h1>
           <p className="dx-fade mt-4 max-w-md font-serif text-xl italic text-ivory/75 lg:mt-8 lg:text-2xl" data-testid="dress-summary">{dress.subtitle || dress.summary}</p>
           <button type="button" onClick={consult} data-testid="dress-consultar-btn" className="dx-fade hair-link eyebrow mt-8 text-champagne lg:mt-14"><span className="dash" />Consultar por este diseño</button>
@@ -117,7 +110,7 @@ export const DressOverlay = () => {
         <DressBody dress={dress} content={content} onZoom={setZoom} onConsult={consult} next={next} onNext={goNext} Film={FilmVideo} />
       </div>
       <div ref={wipe} className="fixed inset-0 z-[30] hidden" aria-hidden="true" />
-      {zoom && <ZoomView item={zoom} onClose={() => setZoom(null)} />}
+      {zoom && <Suspense fallback={null}><ZoomView item={zoom} onClose={() => setZoom(null)} /></Suspense>}
     </div>
   );
 };

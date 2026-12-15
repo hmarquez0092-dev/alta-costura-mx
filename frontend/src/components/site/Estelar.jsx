@@ -3,7 +3,10 @@ import { gsap, scrollToId } from "@/lib/motion";
 import { useSite } from "@/context/SiteContext";
 
 const Img = ({ m, className = "", position = "50% 30%" }) => (
-  <img src={m.src} alt={m.alt} loading="lazy" decoding="async" className={`absolute inset-0 h-full w-full object-cover ${className}`} style={{ objectPosition: position }} />
+  <picture>
+    {m.full && <source media="(min-width: 1024px)" srcSet={`${m.src} 1x, ${m.full} 2x`} />}
+    <img src={m.src} alt={m.alt} loading="lazy" decoding="async" className={`absolute inset-0 h-full w-full object-cover ${className}`} style={{ objectPosition: position }} />
+  </picture>
 );
 
 // Protagonist chapter: a scroll "descent" down the staircase, light turning from ivory to warm amber.
@@ -19,16 +22,27 @@ export const Estelar = () => {
     if (!animationsOn) return undefined;
     const sec = ref.current;
     const desktop = window.matchMedia("(min-width: 1024px)").matches;
+    // Follow the actual scrubbed background. Crossfading foreground and background
+    // simultaneously makes them indistinguishable in the middle of the transition.
+    const syncContrast = () => {
+      const [r, g, b] = gsap.utils.splitColor(sec.style.backgroundColor).map(channel => {
+        const c = channel / 255;
+        return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+      });
+      const y = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+      sec.dataset.header = y > 0.179 ? "light" : "dark";
+      sec.style.color = y > 0.2 ? "#0B0A09" : y > 0.179 ? "#000" : y > 0.15 ? "#fff" : "#F4EFE6";
+      sec.style.setProperty("--accent", y < 0.11 ? dress.palette.accent : "currentColor");
+    };
     const ctx = gsap.context(() => {
       const st = desktop
         ? { trigger: sec, pin: true, start: "top top", end: "+=260%", scrub: 0.8, refreshPriority: 3 }
         : { trigger: sec, start: "top 70%", end: "bottom bottom", scrub: 0.8 };
       const tl = gsap.timeline({
-        scrollTrigger: { ...st, onUpdate: (s) => { sec.dataset.header = s.progress > 0.3 ? "dark" : "light"; } },
+        scrollTrigger: st, onUpdate: syncContrast,
       });
       tl.fromTo(sec, { backgroundColor: "#F1E9DC" }, { backgroundColor: "#C9A06C", ease: "none", duration: 0.7 }, 0)
         .to(sec, { backgroundColor: dress.palette.bg, ease: "none", duration: 0.9 }, 0.7)
-        .fromTo(".es-ink", { color: "#0B0A09" }, { color: "#F4EFE6", ease: "none", duration: 1.2 }, 0.3)
         .fromTo(".es-main", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", ease: "none", duration: 1.3 }, 0)
         .fromTo(".es-main img", { yPercent: -10, scale: 1.16 }, { yPercent: 0, scale: 1, ease: "none", duration: 2.2 }, 0)
         .fromTo(".es-step", { opacity: 0, y: -18 }, { opacity: 1, y: 0, stagger: 0.32, duration: 0.45 }, 0.55)
@@ -37,7 +51,13 @@ export const Estelar = () => {
         .fromTo(".es-lateral", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.9 }, 2.3)
         .to({}, { duration: 0.4 });
     }, sec);
-    return () => { ctx.revert(); sec.dataset.header = "dark"; };
+    syncContrast();
+    return () => {
+      ctx.revert();
+      sec.style.removeProperty("color");
+      sec.style.removeProperty("--accent");
+      sec.dataset.header = "dark";
+    };
   }, [animationsOn, dress]);
 
   const consult = () => { setPrefill({ name: dress.name, at: Date.now() }); scrollToId("citas"); };
@@ -51,9 +71,9 @@ export const Estelar = () => {
           <span className="es-lateral absolute inset-0 overflow-hidden" style={animationsOn ? undefined : { display: "none" }}><Img m={M[e.lateral]} position="50% 25%" /></span>
         </button>
         <div className="es-ink lg:col-span-6 lg:col-start-7">
-          <p className="eyebrow" style={{ color: dress.palette.accent }}>{e.eyebrow}</p>
+          <p className="eyebrow" style={{ color: `var(--accent, ${dress.palette.accent})` }}>{e.eyebrow}</p>
           <h2 className="display mt-4 text-5xl sm:text-6xl lg:mt-6 lg:text-[6.4rem]" data-testid="estelar-title">{dress.name}</h2>
-          <p className="mt-3 font-serif text-xl italic opacity-75 lg:mt-5 lg:text-2xl">{dress.subtitle}</p>
+          <p className="mt-3 font-serif text-xl italic lg:mt-5 lg:text-2xl">{dress.subtitle}</p>
           <ol className="mt-8 space-y-3 lg:mt-12 lg:space-y-4" data-testid="estelar-steps">
             {e.steps.map((s, i) => (
               <li key={s} className="es-step" style={{ marginLeft: `${i * 1.6}rem` }}>
@@ -64,7 +84,7 @@ export const Estelar = () => {
           </ol>
           <div className="mt-8 flex flex-wrap gap-x-10 gap-y-3 lg:mt-12">
             <button type="button" onClick={() => openDress(dress.slug, plate.current)} className="hair-link eyebrow" data-testid="estelar-discover-btn"><span className="dash" />Descubrir la pieza</button>
-            <button type="button" onClick={consult} className="hair-link eyebrow" style={{ color: dress.palette.accent }} data-testid="estelar-consultar-btn">Consultar por este diseño</button>
+            <button type="button" onClick={consult} className="hair-link eyebrow" style={{ color: `var(--accent, ${dress.palette.accent})` }} data-testid="estelar-consultar-btn">Consultar por este diseño</button>
           </div>
         </div>
       </div>

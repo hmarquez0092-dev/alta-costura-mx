@@ -124,7 +124,7 @@ async def sitemap(request: Request):
     host = request.headers.get("x-forwarded-host") or request.headers.get("host")
     base = f"https://{host}"
     content = await db.site_content.find_one({"_id": CONTENT_ID}, {"dresses.slug": 1}) or {}
-    paths = ["/", "/aviso-de-privacidad"] + [f"/vestido/{d['slug']}" for d in content.get("dresses", [])]
+    paths = ["/", "/aviso-de-privacidad", "/terminos"] + [f"/vestido/{d['slug']}" for d in content.get("dresses", [])]
     urls = "".join(f"<url><loc>{base}{p}</loc></url>" for p in paths)
     xml = f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>'
     return Response(xml, media_type="application/xml")

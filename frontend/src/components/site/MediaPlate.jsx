@@ -4,14 +4,17 @@ import { FilmVideo } from "@/components/site/FilmVideo";
 import { Placeholder } from "@/components/site/Placeholder";
 
 const Still = ({ media, position, eager, fit }) => (
-  <img
-    src={media.src}
-    alt={media.alt}
-    loading={eager ? "eager" : "lazy"}
-    decoding="async"
-    className={`absolute inset-0 h-full w-full ${fit === "contain" ? "object-contain" : "object-cover"}`}
-    style={{ objectPosition: position }}
-  />
+  <picture>
+    {media.full && <source media="(min-width: 1024px)" srcSet={`${media.src} 1x, ${media.full} 2x`} />}
+    <img
+      src={media.src}
+      alt={media.alt}
+      loading={eager ? "eager" : "lazy"}
+      decoding="async"
+      className={`absolute inset-0 h-full w-full ${fit === "contain" ? "object-contain" : "object-cover"}`}
+      style={{ objectPosition: position }}
+    />
+  </picture>
 );
 
 // Photo that crossfades into its matching film once in view (REQ-15).

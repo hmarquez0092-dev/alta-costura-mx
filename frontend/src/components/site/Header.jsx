@@ -1,8 +1,9 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { useSite } from "@/context/SiteContext";
 import { scrollToId } from "@/lib/motion";
 import { NAV } from "@/components/site/nav";
-import { MobileMenu } from "@/components/site/MobileMenu";
+
+const MobileMenu = lazy(() => import("@/components/site/MobileMenu").then(m => ({ default: m.MobileMenu })));
 
 const DESKTOP = NAV.filter((n) => !["inicio", "citas"].includes(n.id));
 
@@ -66,7 +67,7 @@ export const Header = () => {
           </div>
         </div>
       </header>
-      <MobileMenu open={open} onClose={() => setOpen(false)} />
+      {open && <Suspense fallback={null}><MobileMenu open onClose={() => setOpen(false)} /></Suspense>}
     </>
   );
 };

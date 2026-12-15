@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
+import { startTransition, createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { fetchContent, fetchSettings } from "@/lib/api";
 
@@ -10,31 +10,37 @@ export const EMPTY_SETTINGS = {
 };
 
 const usePrefersReduced = () => {
-  const [reduced, setReduced] = useState(() => window.matchMedia(reducedQuery).matches);
+  const [reduced, setReduced] = useState(false);
   useEffect(() => {
     const mq = window.matchMedia(reducedQuery);
     const on = () => setReduced(mq.matches);
+    on();
     mq.addEventListener("change", on);
     return () => mq.removeEventListener("change", on);
   }, []);
   return reduced;
 };
 
-export const SiteProvider = ({ children }) => {
+export const SiteProvider = ({ children, initialContent }) => {
   const navigate = useNavigate();
   const reduced = usePrefersReduced();
-  const [content, setContent] = useState(null);
+  const [content, setContent] = useState(initialContent);
   const [error, setError] = useState(false);
   const [settings, setSettings] = useState(EMPTY_SETTINGS);
-  const [paused, setPaused] = useState(() => window.matchMedia(reducedQuery).matches);
+  const [override, setPaused] = useState(null);
+  const paused = override ?? reduced;
   const [prefill, setPrefill] = useState(null);
   const [galleryFilter, setGalleryFilter] = useState("todos");
   const flip = useRef(null);
 
   useEffect(() => {
-    fetchContent().then(setContent).catch(() => setError(true));
-    fetchSettings().then(setSettings).catch(() => {});
-  }, []);
+    let active = true;
+    fetchContent().then((latest) => {
+      if (active && (!initialContent || latest.version !== initialContent.version)) setContent(latest);
+    }).catch(() => { if (active && !initialContent) setError(true); });
+    fetchSettings().then(data => { if (active) startTransition(() => setSettings(data)); }).catch(() => {});
+    return () => { active = false; };
+  }, [initialContent]);
 
   const openDress = useCallback(
     (slug, el) => {
@@ -47,7 +53,7 @@ export const SiteProvider = ({ children }) => {
   const value = useMemo(
     () => ({
       content, error, settings, setSettings, reduced, paused,
-      togglePaused: () => setPaused((p) => !p),
+      togglePaused: () => setPaused(!paused),
       animationsOn: !paused && !reduced,
       prefill, setPrefill, galleryFilter, setGalleryFilter, flip, openDress,
     }),

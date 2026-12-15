@@ -1,10 +1,13 @@
 import { useLayoutEffect, useMemo, useRef } from "react";
-import { Flip, ScrollTrigger, gsap } from "@/lib/motion";
+import { Flip } from "gsap/Flip";
+import { ScrollTrigger, gsap } from "@/lib/motion";
 import { useSite } from "@/context/SiteContext";
 import { useSectionMotion } from "@/hooks/useMotion";
 import { Words } from "@/components/site/Kinetic";
 import { FilmVideo } from "@/components/site/FilmVideo";
 import { DressPlate } from "@/components/site/DressPlate";
+
+gsap.registerPlugin(Flip);
 
 const LAYOUT = [
   "col-span-6 lg:col-span-5 lg:col-start-1",
@@ -24,9 +27,9 @@ const DressItem = ({ dress, n, collection }) => (
     </div>
     <figcaption className="mt-4 flex items-baseline justify-between gap-4">
       <span className="font-serif text-2xl leading-tight">{dress.name}</span>
-      <span className="mono-num shrink-0 text-ink/40">{String(n).padStart(2, "0")}</span>
+      <span className="mono-num shrink-0 text-ink/65">{String(n).padStart(2, "0")}</span>
     </figcaption>
-    <p className="eyebrow mt-2 text-ink/45">{collection}</p>
+    <p className="eyebrow mt-2 text-ink/65">{collection}</p>
   </figure>
 );
 
@@ -35,7 +38,7 @@ const FilmItem = ({ media, dress, onOpen }) => (
     <button type="button" onClick={onOpen} aria-label={`Ver ${dress?.name}`} className="block aspect-[9/16] w-full overflow-hidden" data-reveal="mask" data-testid={`gallery-film-${media.dressSlug}`}>
       <FilmVideo media={media} position="50% 35%" className="h-full w-full" />
     </button>
-    <figcaption className="eyebrow mt-3 text-ink/45">En movimiento — {dress?.name}</figcaption>
+    <figcaption className="eyebrow mt-3 text-ink/65">En movimiento — {dress?.name}</figcaption>
   </figure>
 );
 
@@ -77,13 +80,13 @@ export const Galeria = () => {
       <div className="px-5 py-32 md:px-10 lg:px-[6vw] lg:py-48">
         <div className="grid grid-cols-12 gap-x-6">
           <div className="col-span-12 lg:col-span-6">
-            <p className="eyebrow text-ink/50" data-reveal="fade">{g.eyebrow}</p>
+            <p className="eyebrow text-ink/65" data-reveal="fade">{g.eyebrow}</p>
             <Words as="h2" text={g.title} className="display mt-8 block text-6xl sm:text-7xl lg:text-[8rem]" />
           </div>
           <div role="group" aria-label="Filtrar por colección" className="col-span-12 mt-12 flex flex-wrap gap-x-7 gap-y-3 lg:col-span-6 lg:mt-auto lg:justify-end">
             {filters.map((f) => (
               <button key={f.slug} type="button" onClick={() => choose(f.slug)} aria-pressed={galleryFilter === f.slug} data-testid={`gallery-filter-${f.slug}`}
-                className={`eyebrow border-b pb-1 transition-[color,border-color] duration-500 ${galleryFilter === f.slug ? "border-ink text-ink" : "border-transparent text-ink/45 hover:text-ink"}`}>
+                className={`eyebrow border-b pb-1 transition-[color,border-color] duration-500 ${galleryFilter === f.slug ? "border-ink text-ink" : "border-transparent text-ink/65 hover:text-ink"}`}>
                 {f.name}
               </button>
             ))}
